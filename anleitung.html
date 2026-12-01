@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spurwerk Schritt für Schritt – Spurwerk – GPS Tractor Guidance</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 46rem;
+         margin: 2rem auto; padding: 0 1rem; line-height: 1.55; color: #222; }
+  h1 { font-size: 1.6rem; } h2 { font-size: 1.2rem; margin-top: 2rem; }
+  img { max-width: 100%; height: auto; }
+  nav { background: #f3f3f3; padding: .5rem 1rem; border-radius: .4rem; }
+  code { background: #f3f3f3; padding: 0 .25rem; border-radius: .2rem; }
+</style>
+</head>
+<body>
+<h1>Spurwerk Schritt für Schritt</h1>
+<p>Diese Anleitung zeigt, wie du Spurwerk im Traktor einrichtest und benutzt, zuerst ohne Zusatzgerät und dann mit RTK-Empfänger für zentimetergenaue Spurführung.</p><nav><strong>Kapitel</strong><ul>
+<li><a href="#ueberblick">Überblick</a></li>
+<li><a href="#brauchst">Das brauchst du</a></li>
+<li><a href="#erste-schritte">Erste Schritte</a></li>
+<li><a href="#spurfuehrung">Spurführung</a></li>
+<li><a href="#fahrten">Fahrten, Markierungen, Hindernisse</a></li>
+<li><a href="#sichern">Daten sichern</a></li>
+<li><a href="#rtk">Mit RTK: Empfänger anschließen</a></li>
+<li><a href="#strom">Stromversorgung im Traktor</a></li>
+<li><a href="#sapos">Korrekturdaten SAPOS Baden-Württemberg</a></li>
+<li><a href="#andere">Andere Bundesländer und Länder</a></li>
+<li><a href="#basis">Ohne Mobilfunk: eigene Basisstation</a></li>
+<li><a href="#fehler">Fehlersuche</a></li>
+<li><a href="#wichtig">Wichtig</a></li>
+</ul></nav>
+
+<h2 id="ueberblick">Überblick</h2>
+<p>Spurwerk macht aus einem Android-Tablet eine Spurführung für den Traktor. Es gibt zwei Wege:</p>
+<ul>
+<li><strong>Ohne Zusatzgerät:</strong> Spurwerk nutzt das GPS des Tablets. Die Genauigkeit liegt bei etwa 2 bis 5 m. Das reicht für Felder, Markierungen, Fahrtenbuch und grobe Orientierung, aber nicht für Anschlussfahrten auf wenige Zentimeter.</li>
+<li><strong>Mit RTK-Empfänger:</strong> Ein Empfänger mit Antenne und Korrekturdaten (SAPOS) liefert 1 bis 3 cm. Das brauchst du für Anschlussfahrten beim Säen, Düngen und Spritzen.</li>
+</ul>
+<p>Die Kapitel 1 bis 5 gelten für beide Wege. Ab dem Kapitel "Mit RTK" geht es um die Zusatzhardware.</p>
+<h2 id="brauchst">Das brauchst du</h2>
+<p>Für beide Wege:</p>
+<ul>
+<li>Android-Tablet oder Smartphone mit Android 10 oder neuer. Getestet ist ein Samsung Galaxy Tab A 10.5.</li>
+<li>Halterung im Traktor und eine Stromversorgung (siehe Kapitel "Stromversorgung im Traktor").</li>
+</ul>
+<p>Zusätzlich für RTK:</p>
+<ul>
+<li>RTK-GNSS-Empfänger mit Mehrfrequenz-Antenne, zum Beispiel das ArduSimple simpleRTK2B Basic Starter Kit IP65 mit u-blox ZED-F9P. Bezug: <a href="https://www.ardusimple.de/product/simplertk2b-basic-starter-kit-ip65/?attribute_pa_header-options=without-headers">ArduSimple simpleRTK2B Basic Starter Kit</a></li>
+<li>Mobile Daten auf dem Tablet (SIM oder Handy-Hotspot) für die Korrekturdaten, etwa 20 bis 50 MB pro Arbeitstag.</li>
+<li>Zugang zu einem Korrekturdienst (NTRIP), in Deutschland SAPOS. Die Registrierung steht im Kapitel "Korrekturdaten SAPOS".</li>
+</ul>
+<h2 id="erste-schritte">Erste Schritte</h2>
+<p>Alles in diesem Kapitel funktioniert mit dem GPS des Tablets.</p>
+<ol>
+<li><strong>Standort erlauben.</strong> Beim ersten Start fragt Android nach der Standortfreigabe. Wähle "Beim Verwenden der App" oder "Immer".</li>
+<li><strong>Traktor anlegen.</strong> Startseite, <strong>Geräte</strong>, neuen Traktor anlegen. Trage die Bezeichnung ein, die Spurweite und die Position der GPS-Antenne. Die Antennenposition misst du ab Mitte Hinterachse auf Bodenhöhe, nach vorn oder hinten und seitlich zur Mitte. Unter "Spurführung auf" wählst du, ob die Hinterachse oder ein Rad geführt wird. Ohne RTK ist die Antenne das Tablet selbst, die Angaben sind dann nur grob.</li>
+<li><strong>Gerät anlegen.</strong> Ebenfalls unter <strong>Geräte</strong>: Arbeitsbreite und, falls vorhanden, Fahrgassen für die Sämaschine.</li>
+<li><strong>Feld anlegen.</strong> Startseite, <strong>Felder</strong>. Es gibt drei Wege:</li>
+</ol>
+<ul>
+<li><strong>Import (FIONA, KML):</strong> Datei wählen (KML, KMZ, ZIP oder Shapefile-Teile) und Felder übernehmen.</li>
+<li><strong>Neues Feld:</strong> Feld von Hand anlegen.</li>
+<li><strong>Karte:</strong> Auf der Karte ein Flurstück antippen und mit <strong>Als Feld anlegen</strong> übernehmen.</li>
+</ul>
+<ol>
+<li><strong>Karte ansehen.</strong> Startseite, <strong>Karte</strong>. Du siehst Luftbild und Flurstücke (Baden-Württemberg, amtliche Daten des LGL). Tippen auf ein Flurstück zeigt Nummer, Gemarkung und amtliche Fläche. Langes Drücken legt ein Hindernis an.</li>
+</ol>
+<h2 id="spurfuehrung">Spurführung</h2>
+<p>Öffne ein Feld mit <strong>Navigation starten</strong> in der Feldliste. Oben siehst du die Lichtleiste. Sie zeigt, wie weit du neben der Spur fährst.</p>
+<p><strong>AB-Linie setzen</strong></p>
+<ol>
+<li>Fahre an den Anfang der ersten Spur und tippe <strong>A setzen</strong>.</li>
+<li>Fahre die Spur entlang und tippe am Ende <strong>B setzen</strong>. Die Spuren links und rechts der Linie sind jetzt fest.</li>
+<li>Alternativ rechnet <strong>Vorschlag</strong> die Spuren mit den wenigsten Wendungen. Dazu muss das Feld eine Grenze haben. Du wählst Startseite und Winkel, die App plant den Rest.</li>
+</ol>
+<p><strong>Spurführung benutzen</strong></p>
+<ul>
+<li><strong>◄ Spur</strong> und <strong>Spur ►</strong> springen auf die nächste Spur links oder rechts.</li>
+<li><strong>Arbeit</strong> schaltet zwischen Arbeit und Pause. Fläche und Arbeitsstrecke zählen nur bei Arbeit.</li>
+<li><strong>Folgen</strong> lässt die Karte mit dem Traktor mitlaufen.</li>
+<li><strong>Großanzeige</strong> zeigt die Abweichung ohne Karte, gut lesbar aus dem Augenwinkel.</li>
+<li><strong>Neue AB</strong> verwirft die aktuelle Linie, die Fahrt läuft weiter.</li>
+<li><strong>Beenden</strong> schließt die Spurführung.</li>
+</ul>
+<p><strong>AB-Kurve</strong></p>
+<p>Der Umschalter neben <strong>A setzen</strong> zeigt <strong>Gerade</strong> oder <strong>Kurve</strong>. Stelle ihn auf <strong>Kurve</strong>, tippe <strong>A setzen</strong>, fahre die Strecke entlang und tippe am Ende <strong>B setzen</strong>. Spurwerk zeichnet die gefahrene Spur auf. Die Kurve muss mindestens 5 m lang sein. Die weiteren Spuren laufen parallel zur Kurve.</p>
+<p><strong>Fahrgassen</strong></p>
+<p>Für Sämaschinen zählt Spurwerk die Fahrgassen mit und zeigt sie an, symmetrisch oder halbseitig. Die Einstellung steht im Gerät.</p>
+<p><strong>Sprachbefehle</strong></p>
+<p>Arbeit und Pause lassen sich mit Sprachbefehlen schalten. Beim Pflug sind es "ab" und "auf", beim Streuer "auf" und "zu", immer gelten "stop" und "weiter". Die Erkennung läuft ohne Internet auf dem Tablet. Die Wörter stellst du in den Einstellungen ein.</p>
+<h2 id="fahrten">Fahrten, Markierungen, Hindernisse</h2>
+<ul>
+<li><strong>Fahrt starten:</strong> Beim Start wählst du Feld, Traktor, Gerät und Arbeitsgang, dazu Sorte oder Mittel und Menge. Jede Fahrt landet in <strong>Arbeitsgänge</strong>. Dort trägst du Arbeitsgänge auch nachträglich ein und bearbeitest sie.</li>
+<li><strong>Markieren:</strong> In der Spurführung hält <strong>Markieren</strong> eine Stelle fest, zum Beispiel Stein, Nässe oder Wildschaden. Alle Markierungen findest du in der Markierungsliste, dort auch mit "Auf Karte".</li>
+<li><strong>Hindernisse:</strong> Feste Hindernisse wie Mast, Schacht oder Baum legst du unter <strong>Hindernisse</strong> an, als Kreis oder Rechteck. Beim Annähern warnt ein Ton. Die Abstände stellst du in den Einstellungen ein. Strommasten lassen sich aus OpenStreetMap übernehmen.</li>
+<li><strong>Hilfsformeln:</strong> Startseite, <strong>Hilfsformeln</strong>, zum Beispiel für Düngermenge und Saatmenge.</li>
+<li><strong>Grenzpunkte:</strong> Auf der Karte zeigt ein Flurstück die amtlichen Grenzpunkte. <strong>Hinführen</strong> leitet dich mit Pfeil zum Punkt. Eigene Positionen misst du mit <strong>Eigene Position</strong> ein. Die Werte sind nicht rechtsverbindlich.</li>
+</ul>
+<h2 id="sichern">Daten sichern</h2>
+<p>Alles bleibt nur auf dem Gerät. Es gibt keine automatische Online-Sicherung. Sichere deshalb selbst, sonst gehen die Daten bei Defekt, Verlust oder Neuinstallation verloren.</p>
+<ol>
+<li>Startseite, <strong>Export / Import</strong>.</li>
+<li><strong>Sicherung erstellen</strong> speichert alle Daten in einer JSON-Datei. Teile sie per E-Mail oder Messenger oder lege sie auf dem PC ab.</li>
+<li><strong>Arbeitsgänge als CSV speichern</strong> erzeugt eine Tabelle für Excel oder LibreOffice.</li>
+<li><strong>Sicherung öffnen …</strong> spielt eine Sicherung wieder ein. "Ergänzen" lässt Vorhandenes stehen, "Ersetzen" löscht die gewählten Bereiche zuerst. Vor jedem Einspielen legt Spurwerk selbst eine Sicherung an (die letzten 10 bleiben).</li>
+</ol>
+<p><strong>Abgleich mit dem PC</strong></p>
+<p>Das Windows-Programm Spurwerk PC gleicht Daten im eigenen WLAN mit dem Tablet ab, verschlüsselt per QR-Code:</p>
+<ol>
+<li>Am PC in Spurwerk links <strong>Abgleich</strong> und <strong>Abgleich starten</strong>.</li>
+<li>Am Tablet unter <strong>Export / Import</strong> auf <strong>Mit PC abgleichen …</strong> und den QR-Code scannen.</li>
+<li>Mit <strong>Abgleichen</strong> bestätigen.</li>
+</ol>
+<h2 id="rtk">Mit RTK: Empfänger anschließen</h2>
+<p>Dieses Kapitel gilt nur, wenn du einen RTK-Empfänger nutzt.</p>
+<ol>
+<li><strong>Antenne aufs Kabinendach</strong>, möglichst mittig und mit freier Sicht zum Himmel. Die Antenne des Kits hat einen Magnetfuß. Eine Metallfläche darunter (Dach oder Blech, mindestens 10 cm) verbessert den Empfang.</li>
+<li><strong>Antennenkabel</strong> zum Empfänger in der Kabine führen, durch Tür- oder Fensterdichtung und ohne Knick.</li>
+<li><strong>Empfänger per USB ans Tablet</strong> anschließen. Die Stromversorgung dazu steht im nächsten Kapitel. Android fragt "Spurwerk für dieses USB-Gerät öffnen?", antworte mit <strong>Immer</strong> und <strong>OK</strong>. Wenn die Zusatz-App GNSS Master auf dem Tablet läuft, beende sie vorher, sie belegt sonst den USB-Port.</li>
+<li><strong>In Spurwerk:</strong> Startseite, <strong>GNSS</strong>, <strong>USB</strong>, beim Empfänger auf <strong>Verbinden</strong>. Die Baudrate spielt beim F9P über USB keine Rolle. Das Fragezeichen oben auf der GNSS-Seite öffnet diese Anleitung.</li>
+<li><strong>Antennenposition eintragen:</strong> Startseite, <strong>Geräte</strong>, Traktor öffnen, Abstand der Antenne zur Hinterachse und seitlich zur Mitte messen und eintragen, dazu die Spurweite. Erst damit führt die Spurführung auf Hinterachse oder Rad statt auf die Antenne.</li>
+</ol>
+<p>Ab Werk gibt der simpleRTK2B die Position einmal pro Sekunde aus. Für eine flüssigere Anzeige kannst du am PC mit dem kostenlosen Programm *u-center* von u-blox die Rate auf 5 Hz stellen. ArduSimple beschreibt das auf seiner Webseite. Nötig ist das nicht.</p>
+<h2 id="strom">Stromversorgung im Traktor</h2>
+<p>Das Tablet muss im Traktor am Ladegerät hängen, denn der Empfänger bekommt seinen Strom über das USB-Kabel vom Tablet. Das Galaxy Tab A 10.5 hat nur einen USB-C-Anschluss. Dort hängt der Empfänger. Zum Laden brauchst du einen Adapter, der beides gleichzeitig zulässt.</p>
+<p><strong>Aufbau, der mit dem Galaxy Tab A 10.5 funktioniert</strong></p>
+<p>Diese Teile sind ein getestetes Beispiel. Sie sind keine Empfehlung im Sinne einer Garantie, und gleichwertige Teile gehen auch. Preise stehen hier absichtlich nicht, sie ändern sich.</p>
+<ul>
+<li><strong>Ladegerät für die 12-V-Steckdose:</strong> MOSWAG KFZ-Ladegerät mit USB-C und USB-A, QC 3.0. <a href="https://www.amazon.de/dp/B0DG2TQ4R9">Beispiel bei Amazon</a></li>
+<li><strong>Adapter mit Ladeanschluss:</strong> 2-in-1 USB-C-auf-USB-3.2-OTG-Adapter mit PD-100-W-Ladeanschluss. Er steckt am Tablet, der Empfänger kommt an den OTG-Anschluss, das Ladekabel an den Ladeanschluss. <a href="https://www.amazon.de/dp/B0FBWPHMVX">Beispiel bei Amazon</a></li>
+<li><strong>USB-C-Kabel mit Winkelstecker:</strong> Baseus USB-C auf USB-C, 100 W, 1 m, 90°-Stecker. Der Winkelstecker steht nicht vom Tablet ab. <a href="https://www.amazon.de/dp/B0DLWF6JPG">Beispiel bei Amazon</a></li>
+</ul>
+<p>So steckst du es zusammen: Ladegerät in die 12-V-Steckdose, Kabel vom Ladegerät zum Ladeanschluss des Adapters, Adapter ans Tablet, Empfänger an den OTG-Anschluss des Adapters.</p>
+<p><strong>Hinweise</strong></p>
+<ul>
+<li>Nimm ein Ladegerät mit mindestens 2 A.</li>
+<li>Besser als die Steckdose ist ein fest verlegter Anschluss an Zündungsplus mit Sicherung. Dann entlädt sich die Batterie nicht.</li>
+<li>Die meisten Traktoren haben 12 V. Bei einem 24-V-Bordnetz brauchst du einen 24-auf-5-V-Wandler.</li>
+<li>Billige Ladegeräte stören den GNSS-Empfang. Lege Ladegerät und Kabel weit weg von der Antenne.</li>
+<li>Ein Tablet in der prallen Sonne wird heiß und hört auf zu laden. Eine schattige Halterung oder eine Sonnenblende hilft.</li>
+<li>Nicht jedes Tablet lädt über einen Adapter, während es ein USB-Gerät versorgt. Teste den Aufbau mit deinem Tablet zu Hause, bevor du aufs Feld fährst.</li>
+<li>Ein Empfänger mit Bluetooth-Modul macht den Adapter überflüssig, weil der USB-C-Anschluss dann zum Laden frei bleibt. Bluetooth-Empfänger verbindest du auf der GNSS-Seite unter <strong>Bluetooth</strong>.</li>
+</ul>
+<h2 id="sapos">Korrekturdaten SAPOS Baden-Württemberg</h2>
+<p>SAPOS ist der Korrekturdienst der Landesvermessung. In Baden-Württemberg ist er seit Dezember 2024 entgeltfrei ("Open SAPOS"). Für die Registrierung erhebt das LGL einmalig 150 € Verwaltungsentgelt je Nutzerkennung (Stand: Webseite gpps-web.sapos-bw.de).</p>
+<p><strong>Registrieren</strong></p>
+<ol>
+<li>Im Browser öffnen: <a href="https://gpps-web.sapos-bw.de/heps.php">SAPOS BW, Registrierung HEPS</a></li>
+<li>Den Dienst <strong>HEPS</strong> (hochpräziser Echtzeit-Positionierungsdienst, RTK) auswählen und das Formular ausfüllen.</li>
+<li>Nach der Freischaltung kommen die <strong>HEPS-Kennung</strong> (Benutzername) und das <strong>Passwort</strong> per Post oder E-Mail.</li>
+</ol>
+<p><strong>In Spurwerk eintragen</strong></p>
+<p>Startseite, <strong>GNSS</strong>, Bereich <strong>RTK-Korrekturen (NTRIP)</strong>:</p>
+<ul>
+<li><strong>Server:</strong> <code>www.sapos-bw-ntrip.de</code></li>
+<li><strong>Port:</strong> <code>2101</code></li>
+<li><strong>Benutzer:</strong> deine HEPS-Kennung</li>
+<li><strong>Passwort:</strong> dein HEPS-Passwort</li>
+<li><strong>Mountpoint:</strong> auf <strong>Liste</strong> tippen und einen VRS-Eintrag wählen, zum Beispiel <code>VRS_3_4G_BW</code> (GPS, GLONASS, Galileo, BeiDou)</li>
+<li><strong>NMEA GGA an Basisstation senden:</strong> an (für VRS nötig)</li>
+</ul>
+<p>Dann <strong>Speichern &amp; verbinden</strong> und den Schalter oben rechts einschalten. Das Passwort liegt verschlüsselt im Android-Keystore.</p>
+<p><strong>Prüfen</strong></p>
+<ul>
+<li>Die Statuszeile zeigt "Empfange: … kB" und zählt hoch.</li>
+<li>Nach 30 Sekunden bis wenigen Minuten wechselt die Fix-Anzeige von "GPS" über <strong>RTK Float</strong> (gelb) auf <strong>RTK Fix</strong> (grün).</li>
+<li>Die Genauigkeit liegt dann bei etwa 0,010 bis 0,030 m.</li>
+</ul>
+<h2 id="andere">Andere Bundesländer und Länder</h2>
+<p>Jedes Bundesland betreibt SAPOS selbst, mit eigener Registrierung, eigenem Server und eigenen Mountpoint-Namen. Gebühren und Bedingungen unterscheiden sich. Viele Länder bieten SAPOS inzwischen kostenfrei an.</p>
+<ol>
+<li>Auf <a href="https://www.sapos.de">www.sapos.de</a> das eigene Bundesland wählen und dort den Dienst <strong>HEPS</strong> registrieren.</li>
+<li>Aus der Zugangsmail Server, Port, Benutzer und Passwort übernehmen.</li>
+<li>In Spurwerk wie oben eintragen. Beim Mountpoint über <strong>Liste</strong> einen Eintrag mit <strong>VRS</strong> nehmen und "GGA senden" einschalten.</li>
+</ol>
+<p>An Landesgrenzen nimmst du den Dienst des Landes, in dem du arbeitest. VRS-Mountpoints funktionieren meist auch einige Kilometer über die Grenze.</p>
+<p>Spurwerk arbeitet mit jedem Dienst, der <strong>NTRIP</strong> mit RTCM 3 anbietet. Du brauchst immer dieselben vier Angaben: Server, Port, Benutzer mit Passwort und Mountpoint. Beispiele:</p>
+<ul>
+<li>Österreich: APOS (BEV) und Anbieter mit eigenem RTK-Netz</li>
+<li>Schweiz: swipos (swisstopo)</li>
+<li>Niederlande: NETPOS (Kadaster), 06-GPS</li>
+<li>Frankreich und Europa: Centipede, ein kostenloses Gemeinschaftsnetz mit Basisstation in der Nähe</li>
+<li>Weltweit: kommerzielle Netze, zum Beispiel HxGN SmartNet und Trimble VRS Now</li>
+</ul>
+<p>Bei Netzen mit einzelnen Basisstationen (zum Beispiel Centipede, RTK2go) wählst du den Mountpoint der nächstgelegenen Station. Über etwa 30 km Abstand nimmt die Genauigkeit spürbar ab.</p>
+<h2 id="basis">Ohne Mobilfunk: eigene Basisstation</h2>
+<p>Wer auf dem Feld kein Netz hat, kann eine zweite simpleRTK2B als feste Basisstation am Hof betreiben. Die Korrekturen gehen per Funk, zum Beispiel mit einem LoRa- oder XBee-Modul, an den Empfänger im Traktor. Spurwerk braucht dann keinen NTRIP-Zugang, der Empfänger meldet selbst "RTK Fix". ArduSimple beschreibt den Aufbau auf seiner Webseite.</p>
+<h2 id="fehler">Fehlersuche</h2>
+<ul>
+<li><strong>Es bleibt bei "RTK Float":</strong> Prüfe die freie Sicht zum Himmel und den Mobilfunk und warte einige Minuten. Bei starker Sonnenaktivität (Ionosphäre) dauert das Fixen länger. SAPOS BW meldet das auf seiner Startseite.</li>
+<li><strong>"Kein GPS-Fix" oder "GPS ausgefallen":</strong> Spurwerk meldet das nach 3 Sekunden ohne Position. Prüfe Kabel, Antenne und Standortfreigabe.</li>
+<li><strong>Der Empfänger wird nicht gefunden:</strong> Prüfe das USB-Kabel und den Adapter. Beende GNSS Master. Tippe auf der GNSS-Seite unter <strong>USB</strong> neu auf <strong>Verbinden</strong>.</li>
+<li><strong>Das Tablet lädt nicht:</strong> Prüfe Ladegerät, Kabel und Adapter nacheinander einzeln. Siehe die Hinweise im Kapitel "Stromversorgung im Traktor".</li>
+<li><strong>Der interne Empfänger bleibt ungenau:</strong> Unter Einstellungen zeigt <strong>GNSS-Diagnose</strong>, ob er Rohmessungen und Trägerphase liefert.</li>
+</ul>
+<h2 id="wichtig">Wichtig</h2>
+<ul>
+<li>Spurwerk ist eine Lenkhilfe zum Anzeigen, keine automatische Lenkung. Du bleibst verantwortlich für die Fahrt.</li>
+<li>Grenzpunkte und eigene Einmessungen sind nicht rechtsverbindlich. Maßgeblich sind das Vermessungsamt und öffentlich bestellte Vermessungsingenieure.</li>
+<li>Kartendaten: © OpenStreetMap-Mitwirkende, LGL Baden-Württemberg (dl-de/by-2-0).</li>
+<li>Fragen und Fehler: info.mdreher@gmx.de</li>
+</ul>
+</body>
+</html>

@@ -11,6 +11,7 @@ Quellcode der App ist nicht Teil dieses Repositorys.
 | Datei | Zweck |
 |---|---|
 | `datenschutz.md` / `datenschutz.html` | Datenschutzerklärung der App |
+| `anleitung.md` / `anleitung.html` | Anleitung: ohne und mit RTK, Stromversorgung, SAPOS |
 | `modelle/vosk-model-small-de-0.15.zip` | Sprachmodell für die Sprachsteuerung |
 
 ## Datenschutz
