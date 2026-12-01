@@ -24,6 +24,21 @@ Zusätzlich für RTK:
 - Mobile Daten auf dem Tablet (SIM oder Handy-Hotspot) für die Korrekturdaten, etwa 20 bis 50 MB pro Arbeitstag.
 - Zugang zu einem Korrekturdienst (NTRIP), in Deutschland SAPOS. Die Registrierung steht im Kapitel "Korrekturdaten SAPOS".
 
+**Meine Ausrüstung als Beispiel**
+
+Mit diesen Teilen läuft Spurwerk bei mir im Traktor. Die Kosten sind ungefähre Preise inklusive MwSt. ohne Versand (Stand November 2026) und ändern sich. Gleichwertige Teile funktionieren auch.
+
+| Teil | Beschreibung | ca. Kosten | Link |
+|---|---|---|---|
+| Tablet Samsung Galaxy Tab A 10.5 | Anzeige im Traktor, Android, ein USB-C-Anschluss | schon vorhanden | – |
+| ArduSimple simpleRTK2B Basic Starter Kit IP65 | RTK-Empfänger (u-blox ZED-F9P) mit Mehrfrequenz-Antenne und Magnetfuß, Genauigkeit 1–3 cm | 210–260 € | [ArduSimple](https://www.ardusimple.de/product/simplertk2b-basic-starter-kit-ip65/?attribute_pa_header-options=without-headers) |
+| MOSWAG KFZ-Ladegerät | Für die 12-V-Steckdose, USB-C und USB-A, QC 3.0 | 5–10 € | [Amazon](https://www.amazon.de/dp/B0DG2TQ4R9) |
+| 2-in-1 USB-C-OTG-Adapter mit Ladeanschluss | Empfänger und Ladekabel gleichzeitig am einzigen USB-C-Anschluss des Tablets, PD bis 100 W | ca. 10 € | [Amazon](https://www.amazon.de/dp/B0FBWPHMVX) |
+| Baseus USB-C-Kabel 1 m mit 90°-Stecker | Vom Ladegerät zum Adapter, der Winkelstecker steht nicht ab | 8–20 € | [Amazon](https://www.amazon.de/dp/B0DLWF6JPG) |
+| SAPOS-Zugang Baden-Württemberg (HEPS) | Korrekturdaten für RTK, Nutzung entgeltfrei, einmaliges Verwaltungsentgelt | 150 € einmalig | [SAPOS BW](https://gpps-web.sapos-bw.de/heps.php) |
+
+Ohne Tablet kommst du für RTK auf etwa 380 bis 450 €. Ohne RTK brauchst du nur Tablet, Halterung und Ladegerät.
+
 ## Erste Schritte {#erste-schritte}
 
 Alles in diesem Kapitel funktioniert mit dem GPS des Tablets.
@@ -111,7 +126,7 @@ Das Tablet muss im Traktor am Ladegerät hängen, denn der Empfänger bekommt se
 
 **Aufbau, der mit dem Galaxy Tab A 10.5 funktioniert**
 
-Diese Teile sind ein getestetes Beispiel. Sie sind keine Empfehlung im Sinne einer Garantie, und gleichwertige Teile gehen auch. Preise stehen hier absichtlich nicht, sie ändern sich.
+Diese Teile sind ein getestetes Beispiel. Sie sind keine Empfehlung im Sinne einer Garantie, und gleichwertige Teile gehen auch. Ungefähre Preise stehen in der Tabelle im Kapitel "Das brauchst du".
 
 - **Ladegerät für die 12-V-Steckdose:** MOSWAG KFZ-Ladegerät mit USB-C und USB-A, QC 3.0. [Beispiel bei Amazon](https://www.amazon.de/dp/B0DG2TQ4R9)
 - **Adapter mit Ladeanschluss:** 2-in-1 USB-C-auf-USB-3.2-OTG-Adapter mit PD-100-W-Ladeanschluss. Er steckt am Tablet, der Empfänger kommt an den OTG-Anschluss, das Ladekabel an den Ladeanschluss. [Beispiel bei Amazon](https://www.amazon.de/dp/B0FBWPHMVX)
