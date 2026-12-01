@@ -1,6 +1,6 @@
 # Datenschutzerklärung Spurwerk – GPS Tractor Guidance
 
-Stand: November 2026
+Stand: Dezember 2026
 
 **Verantwortlich:** Martin Dreher, E-Mail: info.mdreher@gmx.de
 
@@ -20,6 +20,10 @@ Gerät nur in den unten genannten Fällen, die du selbst auslöst.
   Besitzer und Pächter von Flurstücken. Gespeichert auf dem Gerät.
 - **Kamera:** nur zum Lesen des QR-Codes beim Abgleich mit dem PC. Es werden
   keine Bilder gespeichert oder übertragen.
+- **Mikrofon:** nur für die Sprachbefehle „Arbeit/Pause“, wenn du sie in den
+  Einstellungen einschaltest, und nur während einer Fahrt bei geöffneter App.
+  Die Erkennung läuft vollständig auf dem Gerät. Es wird nichts aufgenommen,
+  gespeichert oder übertragen.
 - **NTRIP-Zugangsdaten:** Passwort verschlüsselt im Android-Schlüsselspeicher.
 
 ## Wann Daten das Gerät verlassen
@@ -41,6 +45,9 @@ Gerät nur in den unten genannten Fällen, die du selbst auslöst.
    App, die du auswählst (z. B. E-Mail).
 6. **Abgleich mit dem PC:** nur im eigenen Netzwerk zu deinem PC, verschlüsselt
    (AES-256-GCM, Schlüssel nur im QR-Code).
+7. **Sprachmodell:** nur wenn du es in den Einstellungen lädst. Die Datei kommt
+   von GitHub; dabei sieht GitHub deine IP-Adresse. Es werden keine weiteren
+   Daten gesendet.
 
 Es gibt keine Übermittlung an den Entwickler.
 
