@@ -139,6 +139,18 @@ Das Windows-Programm Spurwerk PC gleicht Daten im eigenen WLAN mit dem Tablet ab
 2. Am Tablet unter **Export / Import** auf **Mit PC abgleichen …** und den QR-Code scannen.
 3. Mit **Abgleichen** bestätigen.
 
+**Spurwerk PC installieren und freischalten**
+
+Spurwerk PC kommt als eine Setup-Datei, zum Beispiel Spurwerk-PC-Setup-1.0.0.exe. Die Installation braucht keine Administratorrechte, das Programm landet in deinem Benutzerordner. Windows zeigt bei unbekannten Programmen manchmal "Der Computer wurde durch Windows geschützt". Dann auf **Weitere Informationen** und **Trotzdem ausführen** klicken.
+
+Das Programm läuft nur mit einem Lizenzschlüssel, der zu deinem PC passt:
+
+1. Spurwerk PC starten. Es zeigt einen **Rechnercode**, zum Beispiel K7QM-2XVD-9HTR-4PNC.
+2. Auf **E-Mail schreiben** klicken. Der Rechnercode steht schon in der E-Mail. Ohne Mailprogramm den Code mit dem Kopier-Knopf kopieren und an info.mdreher@gmx.de schicken.
+3. Den Lizenzschlüssel aus der Antwort vollständig in das Feld kopieren und auf **Freischalten** klicken.
+
+Der Schlüssel gilt nur auf diesem PC und bis zu dem Datum, das in der Antwort steht. Die Prüfung läuft ohne Internet. 14 Tage vor dem Ablauf weist das Programm beim Start darauf hin. Auf der Übersicht steht, bis wann die Lizenz gilt. Über **Lizenz verlängern** gibst du einen neuen Schlüssel ein. Für einen neuen PC oder nach einer Neuinstallation von Windows brauchst du einen neuen Schlüssel. Steht das Datum des PCs mehr als einen Tag vor dem Tag der letzten Nutzung, sperrt das Programm, bis Datum und Uhrzeit wieder stimmen.
+
 ## Mit RTK: Empfänger anschließen {#rtk}
 
 Dieses Kapitel gilt nur, wenn du einen RTK-Empfänger nutzt.

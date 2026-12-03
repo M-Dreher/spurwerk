@@ -25,6 +25,11 @@ Gerät nur in den unten genannten Fällen, die du selbst auslöst.
   Die Erkennung läuft vollständig auf dem Gerät. Es wird nichts aufgenommen,
   gespeichert oder übertragen.
 - **NTRIP-Zugangsdaten:** Passwort verschlüsselt im Android-Schlüsselspeicher.
+- **Rechnercode (nur PC-Programm):** Das PC-Programm liest zur Lizenzprüfung
+  die Kennung des Windows-Rechners (MachineGuid) und bildet daraus einen
+  verkürzten, nicht umkehrbaren Rechnercode. Lizenzschlüssel und Datum der
+  letzten Nutzung liegen auf dem PC im Ordner %APPDATA%\Spurwerk. Die Prüfung
+  läuft ohne Internet; das Programm sendet dabei nichts.
 
 ## Wann Daten das Gerät verlassen
 
@@ -49,7 +54,21 @@ Gerät nur in den unten genannten Fällen, die du selbst auslöst.
    von GitHub; dabei sieht GitHub deine IP-Adresse. Es werden keine weiteren
    Daten gesendet.
 
-Es gibt keine Übermittlung an den Entwickler.
+Die App selbst übermittelt nichts an den Entwickler. Daten erhält der
+Entwickler nur, wenn du für das PC-Programm eine Lizenz per E-Mail anforderst.
+
+## Lizenz für das PC-Programm
+
+Für die Freischaltung schickst du per E-Mail den Rechnercode an
+info.mdreher@gmx.de. Der Entwickler erhält dabei den Rechnercode, deine
+E-Mail-Adresse und was du sonst in die E-Mail schreibst (z. B. Name und
+Betrieb). Er nutzt diese Angaben, um den Lizenzschlüssel zu erstellen und zu
+schicken und um ausgestellte Lizenzen nachzuhalten (Rechnercode, Ablaufdatum,
+Name). Rechtsgrundlage ist die Erfüllung des Vertrags (Art. 6 Abs. 1 lit. b
+DSGVO). Die Angaben werden gespeichert, solange die Lizenz läuft und soweit
+gesetzliche Aufbewahrungspflichten bestehen, und nicht an Dritte weitergegeben.
+Der E-Mail-Verkehr läuft über die Anbieter deines und des Entwickler-Postfachs
+(GMX).
 
 ## Speicherdauer und Löschen
 
@@ -63,8 +82,9 @@ PC-Programm).
 
 Du hast das Recht auf Auskunft, Berichtigung, Löschung und Beschwerde bei
 einer Aufsichtsbehörde (in Baden-Württemberg: Landesbeauftragter für den
-Datenschutz und die Informationsfreiheit). Da der Entwickler keine Daten von
-dir erhält, kannst du diese Rechte direkt in der App ausüben.
+Datenschutz und die Informationsfreiheit). Daten in der App kannst du direkt
+in der App einsehen, ändern und löschen. Für Angaben aus einer Lizenzanfrage
+wende dich an die E-Mail-Adresse unten.
 
 ## Kontakt
 
