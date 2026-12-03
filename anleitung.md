@@ -47,7 +47,7 @@ Alles in diesem Kapitel funktioniert mit dem GPS des Tablets.
 2. **Traktor anlegen.** Startseite, **Geräte**, neuen Traktor anlegen. Trage die Bezeichnung ein, die Spurweite und die Position der GPS-Antenne. Die Antennenposition misst du ab Mitte Hinterachse auf Bodenhöhe, nach vorn oder hinten und seitlich zur Mitte. Unter "Spurführung auf" wählst du, ob die Hinterachse oder ein Rad geführt wird. Ohne RTK ist die Antenne das Tablet selbst, die Angaben sind dann nur grob.
 3. **Gerät anlegen.** Ebenfalls unter **Geräte**: Arbeitsbreite und, falls vorhanden, Fahrgassen für die Sämaschine.
 4. **Feld anlegen.** Startseite, **Felder**. Es gibt drei Wege:
-   - **Import (FIONA, KML):** Datei wählen (KML, KMZ, ZIP oder Shapefile-Teile) und Felder übernehmen. Wie du die Flurstücke aus FIONA exportierst, steht im Kapitel [Flurstücke aus FIONA exportieren](#fiona-export).
+   - **Import (FIONA, KML):** Datei wählen (KML, KMZ, ZIP oder Shapefile-Teile) und Felder übernehmen. Wie du die Flurstücke aus FIONA exportierst, steht im nächsten Kapitel "Flurstücke aus FIONA exportieren".
    - **Neues Feld:** Feld von Hand anlegen.
    - **Karte:** Auf der Karte ein Flurstück antippen und mit **Als Feld anlegen** übernehmen.
 5. **Karte ansehen.** Startseite, **Karte**. Du siehst Luftbild und Flurstücke (Baden-Württemberg, amtliche Daten des LGL). Tippen auf ein Flurstück zeigt Nummer, Gemarkung und amtliche Fläche. Langes Drücken legt ein Hindernis an.
@@ -149,7 +149,7 @@ Das Programm läuft nur mit einem Lizenzschlüssel, der zu deinem PC passt:
 2. Auf **E-Mail schreiben** klicken. Der Rechnercode steht schon in der E-Mail. Ohne Mailprogramm den Code mit dem Kopier-Knopf kopieren und an info.mdreher@gmx.de schicken.
 3. Den Lizenzschlüssel aus der Antwort vollständig in das Feld kopieren und auf **Freischalten** klicken.
 
-Der Schlüssel gilt nur auf diesem PC und bis zu dem Datum, das in der Antwort steht. Die Prüfung läuft ohne Internet. 14 Tage vor dem Ablauf weist das Programm beim Start darauf hin. Auf der Übersicht steht, bis wann die Lizenz gilt. Über **Lizenz verlängern** gibst du einen neuen Schlüssel ein. Für einen neuen PC oder nach einer Neuinstallation von Windows brauchst du einen neuen Schlüssel. Steht das Datum des PCs mehr als einen Tag vor dem Tag der letzten Nutzung, sperrt das Programm, bis Datum und Uhrzeit wieder stimmen.
+Der Schlüssel gilt nur auf diesem PC und bis zu dem Datum, das in der Antwort steht. Die Prüfung läuft ohne Internet. 14 Tage vor dem Ablauf weist das Programm beim Start darauf hin. Auf der Übersicht steht, bis wann die Lizenz gilt. Über **Lizenz verlängern** gibst du einen neuen Schlüssel ein. Für einen neuen PC oder nach einer Neuinstallation von Windows brauchst du einen neuen Schlüssel.
 
 ## Mit RTK: Empfänger anschließen {#rtk}
 
