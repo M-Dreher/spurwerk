@@ -23,6 +23,7 @@
 <li><a href="#ueberblick">Überblick</a></li>
 <li><a href="#brauchst">Das brauchst du</a></li>
 <li><a href="#erste-schritte">Erste Schritte</a></li>
+<li><a href="#fiona-export">Flurstücke aus FIONA exportieren</a></li>
 <li><a href="#spurfuehrung">Spurführung</a></li>
 <li><a href="#fahrten">Fahrten, Markierungen, Hindernisse</a></li>
 <li><a href="#sichern">Daten sichern</a></li>
@@ -75,13 +76,35 @@
 <li><strong>Feld anlegen.</strong> Startseite, <strong>Felder</strong>. Es gibt drei Wege:</li>
 </ol>
 <ul>
-<li><strong>Import (FIONA, KML):</strong> Datei wählen (KML, KMZ, ZIP oder Shapefile-Teile) und Felder übernehmen.</li>
+<li><strong>Import (FIONA, KML):</strong> Datei wählen (KML, KMZ, ZIP oder Shapefile-Teile) und Felder übernehmen. Wie du die Flurstücke aus FIONA exportierst, steht im Kapitel <a href="#fiona-export">Flurstücke aus FIONA exportieren</a>.</li>
 <li><strong>Neues Feld:</strong> Feld von Hand anlegen.</li>
 <li><strong>Karte:</strong> Auf der Karte ein Flurstück antippen und mit <strong>Als Feld anlegen</strong> übernehmen.</li>
 </ul>
 <ol>
 <li><strong>Karte ansehen.</strong> Startseite, <strong>Karte</strong>. Du siehst Luftbild und Flurstücke (Baden-Württemberg, amtliche Daten des LGL). Tippen auf ein Flurstück zeigt Nummer, Gemarkung und amtliche Fläche. Langes Drücken legt ein Hindernis an.</li>
 </ol>
+<h2 id="fiona-export">Flurstücke aus FIONA exportieren</h2>
+<p>FIONA ist das Antragsportal des Landes Baden-Württemberg für den Gemeinsamen Antrag. Hast du dort deine Schläge im Geoinformationssystem (GIS) eingetragen, kannst du sie als Datei herunterladen und in Spurwerk übernehmen. Die Menünamen können sich von Jahr zu Jahr leicht ändern.</p>
+<p><strong>Export in FIONA</strong></p>
+<ol>
+<li>Im Browser <a href="https://fiona.landbw.de/fiona/pages/">fiona.landbw.de</a> öffnen und mit Registrierungsnummer und Kennwort anmelden.</li>
+<li>Links im Menü <strong>Geoinformationssystem</strong> wählen. Die Karte zeigt deine Schläge.</li>
+<li>Rechts neben der Karte auf <strong>Menü öffnen</strong> tippen. Im Bereich <strong>Schläge / Teilschläge</strong> steht <strong>Export</strong>.</li>
+<li>Als Koordinatensystem <strong>ETRS89</strong> wählen und auf <strong>Exportieren</strong> klicken.</li>
+<li>Die heruntergeladene ZIP-Datei speichern, meist liegt sie im Ordner Downloads. Sie enthält die Schlaggrenzen als Shapefile, zum Beispiel <code>fiona_…_ETRS89_32N.zip</code>.</li>
+</ol>
+<p>Sind deine Schläge noch nicht im GIS eingetragen, fehlt der Menüpunkt <strong>Export</strong> oder die Datei bleibt leer. Verknüpfe dann in FIONA unter <strong>Flurstücksverzeichnis</strong> jeden Schlag mit der Funktion <strong>Mit Schlag / Teilschlag im GIS verknüpfen</strong> und lege ihn in der Karte an. Das geht nur Schlag für Schlag.</p>
+<p><strong>Datei aufs Tablet bringen</strong></p>
+<p>Kopiere die ZIP-Datei per USB-Kabel, Cloud-Ordner, E-Mail oder Messenger aufs Tablet. Du musst sie nicht entpacken.</p>
+<p><strong>In Spurwerk übernehmen</strong></p>
+<ol>
+<li>Startseite, <strong>Felder</strong>, <strong>Import (FIONA, KML)</strong>.</li>
+<li><strong>Datei wählen</strong> und die ZIP-Datei auswählen. Hast du sie entpackt, wählst du die Shapefile-Teile <code>.shp</code>, <code>.dbf</code> und <code>.prj</code> (und <code>.cpg</code>, falls vorhanden) gemeinsam aus.</li>
+<li>Die Liste zeigt die gefundenen Schläge mit Fläche in ha. Hake die gewünschten an, <strong>Alle</strong> und <strong>Keine</strong> helfen dabei. Bei <strong>Name aus</strong> wählst du die Spalte für den Feldnamen, <strong>automatisch</strong> nimmt in FIONA-Dateien die Spalte <code>bez</code>.</li>
+<li>Mit <strong>Importieren</strong> übernehmen.</li>
+</ol>
+<p>Ein Schlag aus FIONA behält seine FIONA-Kennung. Importierst du die Datei später erneut, erkennt Spurwerk den Schlag und bietet an, das vorhandene Feld zu ersetzen, statt ein zweites anzulegen. Das ist nützlich, wenn sich die Grenzen im neuen Antragsjahr geändert haben.</p>
+<p>Exportierst du in FIONA statt ETRS89 das alte Gauß-Krüger-System, lehnt Spurwerk die Datei ab. Exportiere dann noch einmal mit ETRS89.</p>
 <h2 id="spurfuehrung">Spurführung</h2>
 <p>Öffne ein Feld mit <strong>Navigation starten</strong> in der Feldliste. Oben siehst du die Lichtleiste. Sie zeigt, wie weit du neben der Spur fährst.</p>
 <p><strong>AB-Linie setzen</strong></p>
@@ -93,7 +116,7 @@
 <p><strong>Spurführung benutzen</strong></p>
 <ul>
 <li><strong>◄ Spur</strong> und <strong>Spur ►</strong> springen auf die nächste Spur links oder rechts.</li>
-<li><strong>Arbeit</strong> schaltet zwischen Arbeit und Pause. Fläche und Arbeitsstrecke zählen nur bei Arbeit.</li>
+<li><strong>Arbeit</strong> schaltet zwischen Arbeit und Pause. Fläche und Arbeitsstrecke zählen nur bei Arbeit. Eine neue Fahrt beginnt in Pause. <strong>A setzen</strong> schaltet auf Arbeit.</li>
 <li><strong>Folgen</strong> lässt die Karte mit dem Traktor mitlaufen.</li>
 <li><strong>Großanzeige</strong> zeigt die Abweichung ohne Karte, gut lesbar aus dem Augenwinkel.</li>
 <li><strong>Neue AB</strong> verwirft die aktuelle Linie, die Fahrt läuft weiter.</li>
@@ -104,7 +127,8 @@
 <p><strong>Fahrgassen</strong></p>
 <p>Für Sämaschinen zählt Spurwerk die Fahrgassen mit und zeigt sie an, symmetrisch oder halbseitig. Die Einstellung steht im Gerät.</p>
 <p><strong>Sprachbefehle</strong></p>
-<p>Arbeit und Pause lassen sich mit Sprachbefehlen schalten. Beim Pflug sind es "ab" und "auf", beim Streuer "auf" und "zu", immer gelten "stop" und "weiter". Die Erkennung läuft ohne Internet auf dem Tablet. Die Wörter stellst du in den Einstellungen ein.</p>
+<p>Arbeit und Pause lassen sich mit Sprachbefehlen schalten. Beim Pflug sind es "ab" und "auf", beim Streuer "auf" und "zu", immer gelten "stop" und "weiter" oder "los". Die Erkennung läuft ohne Internet auf dem Tablet. Die Wörter stellst du in den Einstellungen ein.</p>
+<p>Ein erkannter Befehl erscheint für 3 Sekunden oben links auf der Karte, zum Beispiel "Pause" und darunter "Verstanden: aus". Das Mikrofon oben in der Leiste schaltet die Sprachbefehle für die laufende Fahrt ein oder aus. Durchgestrichen heißt aus. Die nächste Fahrt richtet sich wieder nach den Einstellungen.</p>
 <h2 id="fahrten">Fahrten, Markierungen, Hindernisse</h2>
 <ul>
 <li><strong>Fahrt starten:</strong> Beim Start wählst du Feld, Traktor, Gerät und Arbeitsgang, dazu Sorte oder Mittel und Menge. Jede Fahrt landet in <strong>Arbeitsgänge</strong>. Dort trägst du Arbeitsgänge auch nachträglich ein und bearbeitest sie.</li>

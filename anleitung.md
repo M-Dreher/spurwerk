@@ -47,10 +47,39 @@ Alles in diesem Kapitel funktioniert mit dem GPS des Tablets.
 2. **Traktor anlegen.** Startseite, **Geräte**, neuen Traktor anlegen. Trage die Bezeichnung ein, die Spurweite und die Position der GPS-Antenne. Die Antennenposition misst du ab Mitte Hinterachse auf Bodenhöhe, nach vorn oder hinten und seitlich zur Mitte. Unter "Spurführung auf" wählst du, ob die Hinterachse oder ein Rad geführt wird. Ohne RTK ist die Antenne das Tablet selbst, die Angaben sind dann nur grob.
 3. **Gerät anlegen.** Ebenfalls unter **Geräte**: Arbeitsbreite und, falls vorhanden, Fahrgassen für die Sämaschine.
 4. **Feld anlegen.** Startseite, **Felder**. Es gibt drei Wege:
-   - **Import (FIONA, KML):** Datei wählen (KML, KMZ, ZIP oder Shapefile-Teile) und Felder übernehmen.
+   - **Import (FIONA, KML):** Datei wählen (KML, KMZ, ZIP oder Shapefile-Teile) und Felder übernehmen. Wie du die Flurstücke aus FIONA exportierst, steht im Kapitel [Flurstücke aus FIONA exportieren](#fiona-export).
    - **Neues Feld:** Feld von Hand anlegen.
    - **Karte:** Auf der Karte ein Flurstück antippen und mit **Als Feld anlegen** übernehmen.
 5. **Karte ansehen.** Startseite, **Karte**. Du siehst Luftbild und Flurstücke (Baden-Württemberg, amtliche Daten des LGL). Tippen auf ein Flurstück zeigt Nummer, Gemarkung und amtliche Fläche. Langes Drücken legt ein Hindernis an.
+
+## Flurstücke aus FIONA exportieren {#fiona-export}
+
+FIONA ist das Antragsportal des Landes Baden-Württemberg für den Gemeinsamen Antrag. Hast du dort deine Schläge im Geoinformationssystem (GIS) eingetragen, kannst du sie als Datei herunterladen und in Spurwerk übernehmen. Die Menünamen können sich von Jahr zu Jahr leicht ändern.
+
+**Export in FIONA**
+
+1. Im Browser [fiona.landbw.de](https://fiona.landbw.de/fiona/pages/) öffnen und mit Registrierungsnummer und Kennwort anmelden.
+2. Links im Menü **Geoinformationssystem** wählen. Die Karte zeigt deine Schläge.
+3. Rechts neben der Karte auf **Menü öffnen** tippen. Im Bereich **Schläge / Teilschläge** steht **Export**.
+4. Als Koordinatensystem **ETRS89** wählen und auf **Exportieren** klicken.
+5. Die heruntergeladene ZIP-Datei speichern, meist liegt sie im Ordner Downloads. Sie enthält die Schlaggrenzen als Shapefile, zum Beispiel `fiona_…_ETRS89_32N.zip`.
+
+Sind deine Schläge noch nicht im GIS eingetragen, fehlt der Menüpunkt **Export** oder die Datei bleibt leer. Verknüpfe dann in FIONA unter **Flurstücksverzeichnis** jeden Schlag mit der Funktion **Mit Schlag / Teilschlag im GIS verknüpfen** und lege ihn in der Karte an. Das geht nur Schlag für Schlag.
+
+**Datei aufs Tablet bringen**
+
+Kopiere die ZIP-Datei per USB-Kabel, Cloud-Ordner, E-Mail oder Messenger aufs Tablet. Du musst sie nicht entpacken.
+
+**In Spurwerk übernehmen**
+
+1. Startseite, **Felder**, **Import (FIONA, KML)**.
+2. **Datei wählen** und die ZIP-Datei auswählen. Hast du sie entpackt, wählst du die Shapefile-Teile `.shp`, `.dbf` und `.prj` (und `.cpg`, falls vorhanden) gemeinsam aus.
+3. Die Liste zeigt die gefundenen Schläge mit Fläche in ha. Hake die gewünschten an, **Alle** und **Keine** helfen dabei. Bei **Name aus** wählst du die Spalte für den Feldnamen, **automatisch** nimmt in FIONA-Dateien die Spalte `bez`.
+4. Mit **Importieren** übernehmen.
+
+Ein Schlag aus FIONA behält seine FIONA-Kennung. Importierst du die Datei später erneut, erkennt Spurwerk den Schlag und bietet an, das vorhandene Feld zu ersetzen, statt ein zweites anzulegen. Das ist nützlich, wenn sich die Grenzen im neuen Antragsjahr geändert haben.
+
+Exportierst du in FIONA statt ETRS89 das alte Gauß-Krüger-System, lehnt Spurwerk die Datei ab. Exportiere dann noch einmal mit ETRS89.
 
 ## Spurführung {#spurfuehrung}
 
@@ -65,7 +94,7 @@ Alles in diesem Kapitel funktioniert mit dem GPS des Tablets.
 **Spurführung benutzen**
 
 - **◄ Spur** und **Spur ►** springen auf die nächste Spur links oder rechts.
-- **Arbeit** schaltet zwischen Arbeit und Pause. Fläche und Arbeitsstrecke zählen nur bei Arbeit.
+- **Arbeit** schaltet zwischen Arbeit und Pause. Fläche und Arbeitsstrecke zählen nur bei Arbeit. Eine neue Fahrt beginnt in Pause. **A setzen** schaltet auf Arbeit.
 - **Folgen** lässt die Karte mit dem Traktor mitlaufen.
 - **Großanzeige** zeigt die Abweichung ohne Karte, gut lesbar aus dem Augenwinkel.
 - **Neue AB** verwirft die aktuelle Linie, die Fahrt läuft weiter.
@@ -81,7 +110,9 @@ Für Sämaschinen zählt Spurwerk die Fahrgassen mit und zeigt sie an, symmetris
 
 **Sprachbefehle**
 
-Arbeit und Pause lassen sich mit Sprachbefehlen schalten. Beim Pflug sind es "ab" und "auf", beim Streuer "auf" und "zu", immer gelten "stop" und "weiter". Die Erkennung läuft ohne Internet auf dem Tablet. Die Wörter stellst du in den Einstellungen ein.
+Arbeit und Pause lassen sich mit Sprachbefehlen schalten. Beim Pflug sind es "ab" und "auf", beim Streuer "auf" und "zu", immer gelten "stop" und "weiter" oder "los". Die Erkennung läuft ohne Internet auf dem Tablet. Die Wörter stellst du in den Einstellungen ein.
+
+Ein erkannter Befehl erscheint für 3 Sekunden oben links auf der Karte, zum Beispiel "Pause" und darunter "Verstanden: aus". Das Mikrofon oben in der Leiste schaltet die Sprachbefehle für die laufende Fahrt ein oder aus. Durchgestrichen heißt aus. Die nächste Fahrt richtet sich wieder nach den Einstellungen.
 
 ## Fahrten, Markierungen, Hindernisse {#fahrten}
 
