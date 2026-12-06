@@ -50,7 +50,44 @@ Alles in diesem Kapitel funktioniert mit dem GPS des Tablets.
    - **Import (FIONA, KML):** Datei wählen (KML, KMZ, ZIP oder Shapefile-Teile) und Felder übernehmen. Wie du die Flurstücke aus FIONA exportierst, steht im nächsten Kapitel "Flurstücke aus FIONA exportieren".
    - **Neues Feld:** Feld von Hand anlegen.
    - **Karte:** Auf der Karte ein Flurstück antippen und mit **Als Feld anlegen** übernehmen.
-5. **Karte ansehen.** Startseite, **Karte**. Du siehst Luftbild und Flurstücke (Baden-Württemberg, amtliche Daten des LGL). Tippen auf ein Flurstück zeigt Nummer, Gemarkung und amtliche Fläche. Langes Drücken legt ein Hindernis an.
+5. **Karte ansehen.** Startseite, **Karte**. Du siehst Karte, Luftbild oder Satellitenbild und die Flurstücke (Baden-Württemberg, amtliche Daten des LGL). Wie du die Ebenen umschaltest, steht im Kapitel "Kartenebenen". Tippen auf ein Flurstück zeigt Nummer, Gemarkung und amtliche Fläche. Langes Drücken legt ein Hindernis an.
+
+## Kartenebenen {#ebenen}
+
+Der Ebenen-Knopf oben rechts auf jeder Karte hat zwei Schalter:
+
+- **Grundkarte:** Jedes Tippen wechselt der Reihe nach zwischen **Karte**, **Luftbild** und **Satellit**.
+- **Flurstücke:** blendet die Flurstücksgrenzen und -nummern ein oder aus. Sie erscheinen erst, wenn du weit genug hineinzoomst.
+
+Spurwerk merkt sich die Auswahl. Alle drei Grundkarten brauchen Internet.
+
+| Grundkarte | Quelle | Auflösung | Gut für |
+|---|---|---|---|
+| Karte | OpenStreetMap | Straßen, Wege, Orte | Orientierung, Anfahrt zum Feld |
+| Luftbild | LGL Baden-Württemberg, Orthophotos DOP20 | 20 cm pro Bildpunkt | Feldränder, Fahrgassen, Hindernisse, Felder anlegen |
+| Satellit | LGL Baden-Württemberg, Sentinel-2-Monatsmosaik | 10 m pro Bildpunkt | Überblick über den Bestand |
+
+Kann das Luftbild nicht geladen werden, zeigt der Knopf "Luftbild derzeit nicht verfügbar". Das liegt dann meist am Dienst des LGL oder am Mobilfunk. Die Meldung verschwindet von selbst, sobald wieder Bilder kommen.
+
+**Wofür das Satellitenbild taugt**
+
+Das Satellitenbild stammt von den europäischen Sentinel-2-Satelliten. Das LGL setzt aus den Aufnahmen eines Monats ein Gesamtbild von ganz Baden-Württemberg zusammen. Spurwerk zeigt das neueste Monatsbild. Ein Bildpunkt ist 10 × 10 m groß, also so breit wie drei bis vier Spuren. Dafür ist das Bild aktuell, das Luftbild wird dagegen nur alle zwei Jahre neu beflogen.
+
+Sinnvoll ist das Satellitenbild für:
+
+- **Bestand im Blick:** Wie weit ist der Bestand entwickelt, wo ist er lückig oder heller? Grüne Flächen zeigen wachsende Kulturen, braune Flächen offenen Boden oder abgeerntete Felder.
+- **Problemstellen finden:** Nassstellen, Staunässe, Trockenschäden, Wildschäden oder Lager werden als Flecken sichtbar, wenn sie einige Meter groß sind. Fahre hin und setze in der Spurführung eine **Markierung**.
+- **Ernte und Bearbeitung nachvollziehen:** Welche Schläge in der Umgebung sind schon abgeerntet oder bearbeitet?
+- **Teilflächen grob einschätzen:** Unterschiede innerhalb eines Schlags, etwa bessere und schwächere Bereiche, als Hinweis für die Düngung. Für eine genaue teilflächenspezifische Ausbringung reicht die Auflösung nicht.
+- **Neue Feldgrenzen prüfen:** Hat sich ein Feldumriss geändert, seit das Luftbild aufgenommen wurde?
+
+Nicht geeignet ist das Satellitenbild für:
+
+- Spurführung, Anschlussfahrten und Fahrgassen: Einzelne Spuren sind nicht zu erkennen.
+- Feldgrenzen genau einzeichnen oder Hindernisse wie Masten und Schächte finden: Dafür das Luftbild oder die Flurstücke nehmen.
+- Tagesaktuelle Lage: Ein Monatsbild setzt sich aus mehreren Aufnahmen zusammen und zeigt nicht den heutigen Tag.
+
+Beim Hineinzoomen wird das Satellitenbild nur noch vergrößert und unscharf. Das ist bei 10 m Auflösung normal.
 
 ## Flurstücke aus FIONA exportieren {#fiona-export}
 
@@ -252,5 +289,5 @@ Wer auf dem Feld kein Netz hat, kann eine zweite simpleRTK2B als feste Basisstat
 
 - Spurwerk ist eine Lenkhilfe zum Anzeigen, keine automatische Lenkung. Du bleibst verantwortlich für die Fahrt.
 - Grenzpunkte und eigene Einmessungen sind nicht rechtsverbindlich. Maßgeblich sind das Vermessungsamt und öffentlich bestellte Vermessungsingenieure.
-- Kartendaten: © OpenStreetMap-Mitwirkende, LGL Baden-Württemberg (dl-de/by-2-0).
+- Kartendaten: © OpenStreetMap-Mitwirkende, LGL Baden-Württemberg (dl-de/by-2-0). Das Satellitenbild beruht auf Copernicus-Sentinel-2-Daten, aufbereitet vom LGL.
 - Fragen und Fehler: info.mdreher@gmx.de

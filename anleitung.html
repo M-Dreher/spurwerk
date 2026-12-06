@@ -23,6 +23,7 @@
 <li><a href="#ueberblick">Überblick</a></li>
 <li><a href="#brauchst">Das brauchst du</a></li>
 <li><a href="#erste-schritte">Erste Schritte</a></li>
+<li><a href="#ebenen">Kartenebenen</a></li>
 <li><a href="#fiona-export">Flurstücke aus FIONA exportieren</a></li>
 <li><a href="#spurfuehrung">Spurführung</a></li>
 <li><a href="#fahrten">Fahrten, Markierungen, Hindernisse</a></li>
@@ -81,8 +82,39 @@
 <li><strong>Karte:</strong> Auf der Karte ein Flurstück antippen und mit <strong>Als Feld anlegen</strong> übernehmen.</li>
 </ul>
 <ol>
-<li><strong>Karte ansehen.</strong> Startseite, <strong>Karte</strong>. Du siehst Luftbild und Flurstücke (Baden-Württemberg, amtliche Daten des LGL). Tippen auf ein Flurstück zeigt Nummer, Gemarkung und amtliche Fläche. Langes Drücken legt ein Hindernis an.</li>
+<li><strong>Karte ansehen.</strong> Startseite, <strong>Karte</strong>. Du siehst Karte, Luftbild oder Satellitenbild und die Flurstücke (Baden-Württemberg, amtliche Daten des LGL). Wie du die Ebenen umschaltest, steht im Kapitel "Kartenebenen". Tippen auf ein Flurstück zeigt Nummer, Gemarkung und amtliche Fläche. Langes Drücken legt ein Hindernis an.</li>
 </ol>
+<h2 id="ebenen">Kartenebenen</h2>
+<p>Der Ebenen-Knopf oben rechts auf jeder Karte hat zwei Schalter:</p>
+<ul>
+<li><strong>Grundkarte:</strong> Jedes Tippen wechselt der Reihe nach zwischen <strong>Karte</strong>, <strong>Luftbild</strong> und <strong>Satellit</strong>.</li>
+<li><strong>Flurstücke:</strong> blendet die Flurstücksgrenzen und -nummern ein oder aus. Sie erscheinen erst, wenn du weit genug hineinzoomst.</li>
+</ul>
+<p>Spurwerk merkt sich die Auswahl. Alle drei Grundkarten brauchen Internet.</p>
+<div class="tab"><table>
+<tr><th>Grundkarte</th><th>Quelle</th><th>Auflösung</th><th>Gut für</th></tr>
+<tr><td>Karte</td><td>OpenStreetMap</td><td>Straßen, Wege, Orte</td><td>Orientierung, Anfahrt zum Feld</td></tr>
+<tr><td>Luftbild</td><td>LGL Baden-Württemberg, Orthophotos DOP20</td><td>20 cm pro Bildpunkt</td><td>Feldränder, Fahrgassen, Hindernisse, Felder anlegen</td></tr>
+<tr><td>Satellit</td><td>LGL Baden-Württemberg, Sentinel-2-Monatsmosaik</td><td>10 m pro Bildpunkt</td><td>Überblick über den Bestand</td></tr>
+</table></div>
+<p>Kann das Luftbild nicht geladen werden, zeigt der Knopf "Luftbild derzeit nicht verfügbar". Das liegt dann meist am Dienst des LGL oder am Mobilfunk. Die Meldung verschwindet von selbst, sobald wieder Bilder kommen.</p>
+<p><strong>Wofür das Satellitenbild taugt</strong></p>
+<p>Das Satellitenbild stammt von den europäischen Sentinel-2-Satelliten. Das LGL setzt aus den Aufnahmen eines Monats ein Gesamtbild von ganz Baden-Württemberg zusammen. Spurwerk zeigt das neueste Monatsbild. Ein Bildpunkt ist 10 × 10 m groß, also so breit wie drei bis vier Spuren. Dafür ist das Bild aktuell, das Luftbild wird dagegen nur alle zwei Jahre neu beflogen.</p>
+<p>Sinnvoll ist das Satellitenbild für:</p>
+<ul>
+<li><strong>Bestand im Blick:</strong> Wie weit ist der Bestand entwickelt, wo ist er lückig oder heller? Grüne Flächen zeigen wachsende Kulturen, braune Flächen offenen Boden oder abgeerntete Felder.</li>
+<li><strong>Problemstellen finden:</strong> Nassstellen, Staunässe, Trockenschäden, Wildschäden oder Lager werden als Flecken sichtbar, wenn sie einige Meter groß sind. Fahre hin und setze in der Spurführung eine <strong>Markierung</strong>.</li>
+<li><strong>Ernte und Bearbeitung nachvollziehen:</strong> Welche Schläge in der Umgebung sind schon abgeerntet oder bearbeitet?</li>
+<li><strong>Teilflächen grob einschätzen:</strong> Unterschiede innerhalb eines Schlags, etwa bessere und schwächere Bereiche, als Hinweis für die Düngung. Für eine genaue teilflächenspezifische Ausbringung reicht die Auflösung nicht.</li>
+<li><strong>Neue Feldgrenzen prüfen:</strong> Hat sich ein Feldumriss geändert, seit das Luftbild aufgenommen wurde?</li>
+</ul>
+<p>Nicht geeignet ist das Satellitenbild für:</p>
+<ul>
+<li>Spurführung, Anschlussfahrten und Fahrgassen: Einzelne Spuren sind nicht zu erkennen.</li>
+<li>Feldgrenzen genau einzeichnen oder Hindernisse wie Masten und Schächte finden: Dafür das Luftbild oder die Flurstücke nehmen.</li>
+<li>Tagesaktuelle Lage: Ein Monatsbild setzt sich aus mehreren Aufnahmen zusammen und zeigt nicht den heutigen Tag.</li>
+</ul>
+<p>Beim Hineinzoomen wird das Satellitenbild nur noch vergrößert und unscharf. Das ist bei 10 m Auflösung normal.</p>
 <h2 id="fiona-export">Flurstücke aus FIONA exportieren</h2>
 <p>FIONA ist das Antragsportal des Landes Baden-Württemberg für den Gemeinsamen Antrag. Hast du dort deine Schläge im Geoinformationssystem (GIS) eingetragen, kannst du sie als Datei herunterladen und in Spurwerk übernehmen. Die Menünamen können sich von Jahr zu Jahr leicht ändern.</p>
 <p><strong>Export in FIONA</strong></p>
@@ -247,7 +279,7 @@
 <ul>
 <li>Spurwerk ist eine Lenkhilfe zum Anzeigen, keine automatische Lenkung. Du bleibst verantwortlich für die Fahrt.</li>
 <li>Grenzpunkte und eigene Einmessungen sind nicht rechtsverbindlich. Maßgeblich sind das Vermessungsamt und öffentlich bestellte Vermessungsingenieure.</li>
-<li>Kartendaten: © OpenStreetMap-Mitwirkende, LGL Baden-Württemberg (dl-de/by-2-0).</li>
+<li>Kartendaten: © OpenStreetMap-Mitwirkende, LGL Baden-Württemberg (dl-de/by-2-0). Das Satellitenbild beruht auf Copernicus-Sentinel-2-Daten, aufbereitet vom LGL.</li>
 <li>Fragen und Fehler: info.mdreher@gmx.de</li>
 </ul>
 </body>
