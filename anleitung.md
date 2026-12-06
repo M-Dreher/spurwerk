@@ -56,7 +56,7 @@ Alles in diesem Kapitel funktioniert mit dem GPS des Tablets.
 
 Der Ebenen-Knopf oben rechts auf jeder Karte hat zwei Schalter:
 
-- **Grundkarte:** Jedes Tippen wechselt der Reihe nach zwischen **Karte**, **Luftbild** und **Satellit**.
+- **Grundkarte:** Jedes Tippen wechselt der Reihe nach zwischen **Karte**, **Luftbild** und **Sentinel**. Unter **Sentinel** steht der Aufnahmemonat des Bildes, zum Beispiel 04/2026.
 - **Flurstücke:** blendet die Flurstücksgrenzen und -nummern ein oder aus. Sie erscheinen erst, wenn du weit genug hineinzoomst.
 
 Spurwerk merkt sich die Auswahl. Alle drei Grundkarten brauchen Internet.
@@ -65,13 +65,28 @@ Spurwerk merkt sich die Auswahl. Alle drei Grundkarten brauchen Internet.
 |---|---|---|---|
 | Karte | OpenStreetMap | Straßen, Wege, Orte | Orientierung, Anfahrt zum Feld |
 | Luftbild | LGL Baden-Württemberg, Orthophotos DOP20 | 20 cm pro Bildpunkt | Feldränder, Fahrgassen, Hindernisse, Felder anlegen |
-| Satellit | LGL Baden-Württemberg, Sentinel-2-Monatsmosaik | 10 m pro Bildpunkt | Überblick über den Bestand |
+| Sentinel | LGL Baden-Württemberg, Sentinel-2-Monatsmosaik | 10 m pro Bildpunkt | Überblick über den Bestand |
 
 Kann das Luftbild nicht geladen werden, zeigt der Knopf "Luftbild derzeit nicht verfügbar". Das liegt dann meist am Dienst des LGL oder am Mobilfunk. Die Meldung verschwindet von selbst, sobald wieder Bilder kommen.
 
 **Wofür das Satellitenbild taugt**
 
 Das Satellitenbild stammt von den europäischen Sentinel-2-Satelliten. Das LGL setzt aus den Aufnahmen eines Monats ein Gesamtbild von ganz Baden-Württemberg zusammen. Spurwerk zeigt das neueste Monatsbild. Ein Bildpunkt ist 10 × 10 m groß, also so breit wie drei bis vier Spuren. Dafür ist das Bild aktuell, das Luftbild wird dagegen nur alle zwei Jahre neu beflogen.
+
+**Legende zum Satellitenbild**
+
+Ist **Sentinel** gewählt, erscheint im Ebenen-Knopf darunter **Legende**. Sie zeigt den Aufnahmemonat (MM/JJJJ), die Auflösung und die Quelle. Das Satellitenbild ist ein Echtfarbenbild, wie ein Foto von oben. Es hat keine festen Farbklassen. Die Tabelle ist deshalb eine Lesehilfe für typische Farben:
+
+| Farbe im Bild | Bedeutet meist |
+|---|---|
+| Kräftig grün | Dichter, wachsender Bestand: Getreide im Frühjahr, Mais im Sommer, Grünland |
+| Hellgrün, gelblich | Junger oder lückiger Bestand, reifes Getreide kurz vor der Ernte |
+| Braun, ocker | Offener Boden: gepflügt, gesät, noch nicht aufgelaufen oder abgeerntet |
+| Dunkelgrün | Wald, Hecken |
+| Grau, weiß | Siedlungen, Straßen, Folien, Gewächshäuser |
+| Dunkel, fast schwarz | Wasser oder Schatten |
+
+Flecken innerhalb eines Schlags zeigen Unterschiede im Bestand, etwa Nässe, Trockenheit oder schwächere Bereiche. Sichtbar ist das erst ab etwa 20 × 20 m. Ist das Tablet offline, fehlt der Aufnahmemonat unter **Sentinel**, und die Legende zeigt "Monat nicht abrufbar".
 
 Sinnvoll ist das Satellitenbild für:
 

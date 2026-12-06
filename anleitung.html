@@ -87,7 +87,7 @@
 <h2 id="ebenen">Kartenebenen</h2>
 <p>Der Ebenen-Knopf oben rechts auf jeder Karte hat zwei Schalter:</p>
 <ul>
-<li><strong>Grundkarte:</strong> Jedes Tippen wechselt der Reihe nach zwischen <strong>Karte</strong>, <strong>Luftbild</strong> und <strong>Satellit</strong>.</li>
+<li><strong>Grundkarte:</strong> Jedes Tippen wechselt der Reihe nach zwischen <strong>Karte</strong>, <strong>Luftbild</strong> und <strong>Sentinel</strong>. Unter <strong>Sentinel</strong> steht der Aufnahmemonat des Bildes, zum Beispiel 04/2026.</li>
 <li><strong>Flurstücke:</strong> blendet die Flurstücksgrenzen und -nummern ein oder aus. Sie erscheinen erst, wenn du weit genug hineinzoomst.</li>
 </ul>
 <p>Spurwerk merkt sich die Auswahl. Alle drei Grundkarten brauchen Internet.</p>
@@ -95,11 +95,23 @@
 <tr><th>Grundkarte</th><th>Quelle</th><th>Auflösung</th><th>Gut für</th></tr>
 <tr><td>Karte</td><td>OpenStreetMap</td><td>Straßen, Wege, Orte</td><td>Orientierung, Anfahrt zum Feld</td></tr>
 <tr><td>Luftbild</td><td>LGL Baden-Württemberg, Orthophotos DOP20</td><td>20 cm pro Bildpunkt</td><td>Feldränder, Fahrgassen, Hindernisse, Felder anlegen</td></tr>
-<tr><td>Satellit</td><td>LGL Baden-Württemberg, Sentinel-2-Monatsmosaik</td><td>10 m pro Bildpunkt</td><td>Überblick über den Bestand</td></tr>
+<tr><td>Sentinel</td><td>LGL Baden-Württemberg, Sentinel-2-Monatsmosaik</td><td>10 m pro Bildpunkt</td><td>Überblick über den Bestand</td></tr>
 </table></div>
 <p>Kann das Luftbild nicht geladen werden, zeigt der Knopf "Luftbild derzeit nicht verfügbar". Das liegt dann meist am Dienst des LGL oder am Mobilfunk. Die Meldung verschwindet von selbst, sobald wieder Bilder kommen.</p>
 <p><strong>Wofür das Satellitenbild taugt</strong></p>
 <p>Das Satellitenbild stammt von den europäischen Sentinel-2-Satelliten. Das LGL setzt aus den Aufnahmen eines Monats ein Gesamtbild von ganz Baden-Württemberg zusammen. Spurwerk zeigt das neueste Monatsbild. Ein Bildpunkt ist 10 × 10 m groß, also so breit wie drei bis vier Spuren. Dafür ist das Bild aktuell, das Luftbild wird dagegen nur alle zwei Jahre neu beflogen.</p>
+<p><strong>Legende zum Satellitenbild</strong></p>
+<p>Ist <strong>Sentinel</strong> gewählt, erscheint im Ebenen-Knopf darunter <strong>Legende</strong>. Sie zeigt den Aufnahmemonat (MM/JJJJ), die Auflösung und die Quelle. Das Satellitenbild ist ein Echtfarbenbild, wie ein Foto von oben. Es hat keine festen Farbklassen. Die Tabelle ist deshalb eine Lesehilfe für typische Farben:</p>
+<div class="tab"><table>
+<tr><th>Farbe im Bild</th><th>Bedeutet meist</th></tr>
+<tr><td>Kräftig grün</td><td>Dichter, wachsender Bestand: Getreide im Frühjahr, Mais im Sommer, Grünland</td></tr>
+<tr><td>Hellgrün, gelblich</td><td>Junger oder lückiger Bestand, reifes Getreide kurz vor der Ernte</td></tr>
+<tr><td>Braun, ocker</td><td>Offener Boden: gepflügt, gesät, noch nicht aufgelaufen oder abgeerntet</td></tr>
+<tr><td>Dunkelgrün</td><td>Wald, Hecken</td></tr>
+<tr><td>Grau, weiß</td><td>Siedlungen, Straßen, Folien, Gewächshäuser</td></tr>
+<tr><td>Dunkel, fast schwarz</td><td>Wasser oder Schatten</td></tr>
+</table></div>
+<p>Flecken innerhalb eines Schlags zeigen Unterschiede im Bestand, etwa Nässe, Trockenheit oder schwächere Bereiche. Sichtbar ist das erst ab etwa 20 × 20 m. Ist das Tablet offline, fehlt der Aufnahmemonat unter <strong>Sentinel</strong>, und die Legende zeigt "Monat nicht abrufbar".</p>
 <p>Sinnvoll ist das Satellitenbild für:</p>
 <ul>
 <li><strong>Bestand im Blick:</strong> Wie weit ist der Bestand entwickelt, wo ist er lückig oder heller? Grüne Flächen zeigen wachsende Kulturen, braune Flächen offenen Boden oder abgeerntete Felder.</li>
