@@ -174,6 +174,30 @@ Ein erkannter Befehl erscheint für 3 Sekunden oben links auf der Karte, zum Bei
 - **Hilfsformeln:** Startseite, **Hilfsformeln**, zum Beispiel für Düngermenge und Saatmenge.
 - **Grenzpunkte:** Auf der Karte zeigt ein Flurstück die amtlichen Grenzpunkte. **Hinführen** leitet dich mit Pfeil zum Punkt. Eigene Positionen misst du mit **Eigene Position** ein. Die Werte sind nicht rechtsverbindlich.
 
+## Aufgabenplan {#plan}
+
+Im Aufgabenplan planst du Arbeiten für alle Äcker mit gleichem Anbau auf einmal. Spurwerk prüft dabei, ob die Arbeit zum Datum erlaubt ist.
+
+1. **Anbau eintragen:** Öffne ein Feld und wähle unter **Aufgabenplan** den Anbau, zum Beispiel "Brache mit Blühmischung (ÖR 1b)". Beim Import aus FIONA oder KML übernimmt Spurwerk den Anbau, wenn die Datei eine Spalte wie "Kultur" oder "Nutzung" enthält.
+2. **Erosion und Bundesland:** Trag dort auch die Erosionsklasse nach GLÖZ 5 ein (KWasser1, KWasser2, KWind). Die Klasse steht im Flächenverzeichnis deines Agrarantrags. Das Bundesland erkennt Spurwerk aus der Lage der Feldgrenze. Liegt ein Feld direkt an der Landesgrenze, stellst du es von Hand ein.
+3. **Aufgabe planen:** Startseite, **Aufgabenplan**, **Aufgabe planen**. Wähle den Anbau. Alle Felder mit diesem Anbau sind schon angehakt, einzelne nimmst du ab. Dann wählst du Arbeitsgang und Datum.
+4. **Prüfung:** Verstößt die Arbeit gegen eine Regel, erscheint eine orange Warnung mit der Rechtsgrundlage. Ein Beispiel: Mulchen einer Blühfläche im ersten Jahr. Blaue Karten sind Hinweise auf Auflagen, die Spurwerk nicht selbst prüfen kann, etwa Abstände zu Gewässern.
+5. **Maßnahmen bestätigen:** Gibt es eine Ausnahme, stehen unter der Warnung Checkboxen. Ein Beispiel: Pflügen vor Mais im Dezember auf einer KWasser2-Fläche in Baden-Württemberg. Hake "Bewirtschaftung quer zum Hang" an und dazu mindestens eine Maßnahme, etwa "Erosionsschutzstreifen angelegt". Die Karte wird dann grün. Die Aufgabe zeigt ein grünes Zeichen und "mit Maßnahmen zulässig". Die bestätigten Maßnahmen siehst du beim Aufklappen der Aufgabe. Maßnahmen, die nur in bestimmten Zeiten gelten, etwa "zweites Jahr" bei einer Blühfläche ab 1. September, lassen sich außerhalb dieser Zeit nicht anhaken.
+6. **Überschreiben:** Bleibt ein Verstoß, speicherst du mit **Trotzdem speichern**. Die Aufgabe trägt dann ein Warnzeichen.
+7. **Abhaken:** Hake jedes Feld ab, sobald es erledigt ist. Spurwerk trägt die Arbeit dann unter **Arbeitsgänge** ein.
+
+Geprüft werden unter anderem:
+
+- **Brache (ÖR 1a):** kein Mähen und Mulchen vom 1. April bis 15. August, keine Bodenbearbeitung bis 31. August, kein Dünger und kein Pflanzenschutz.
+- **Blühfläche (ÖR 1b):** im ersten Jahr kein Mähen, Mulchen und Umbruch, Einsaat bis 15. Mai.
+- **Düngeverordnung:** Sperrfristen für Ackerland, Grünland und Feldfutter.
+- **GLÖZ 1, 4, 5 und 6:** Dauergrünland, Abstand zu Gewässern, Pflugverbote je Erosionsklasse und Mindestbodenbedeckung.
+- **Baden-Württemberg:** Gewässerrandstreifen und Ausnahmen der Erosionsschutzverordnung. **Bayern:** verschobene Sperrfristen.
+
+Bestätigen lassen sich unter anderem: gleichwertige Maßnahmen auf KWasser2-Flächen in Baden-Württemberg (quer zum Hang plus Erosionsschutzstreifen, raue Winterfurche, rasenbildende Vorfrucht, Abdecken oder schwerer Boden), Ausnahmen bei Winderosion, das zweite Jahr einer Blühfläche, die Aussaat von Wintergerste oder Winterraps auf einer Brache ab 15. August, eine vom Land verschobene Sperrfrist und die Genehmigung beim Dauergrünland. Für KWasser1-Flächen und andere Bundesländer sind noch keine Ausnahmen hinterlegt. Dort bleibt die Warnung, die du überschreiben kannst.
+
+**Hinweis ohne Rechtsgewähr:** Die Regeln haben den Stand Dezember 2026 und gelten für 2027 nur vorläufig. Maßgeblich sind die aktuellen Vorschriften und die Auskunft deiner Bewilligungsstelle.
+
 ## Daten sichern {#sichern}
 
 Alles bleibt nur auf dem Gerät. Es gibt keine automatische Online-Sicherung. Sichere deshalb selbst, sonst gehen die Daten bei Defekt, Verlust oder Neuinstallation verloren.
@@ -193,7 +217,7 @@ Das Windows-Programm Spurwerk PC gleicht Daten im eigenen WLAN mit dem Tablet ab
 
 **Spurwerk PC installieren und freischalten**
 
-Spurwerk PC kommt als eine Setup-Datei, zum Beispiel Spurwerk-PC-Setup-1.0.0.exe. Die Installation braucht keine Administratorrechte, das Programm landet in deinem Benutzerordner. Windows zeigt bei unbekannten Programmen manchmal "Der Computer wurde durch Windows geschützt". Dann auf **Weitere Informationen** und **Trotzdem ausführen** klicken.
+Spurwerk PC kommt als eine Setup-Datei, zum Beispiel Spurwerk-PC-Setup-1.0.0-build3.exe. Die Installation braucht keine Administratorrechte, das Programm landet in deinem Benutzerordner. Windows zeigt bei unbekannten Programmen manchmal "Der Computer wurde durch Windows geschützt". Dann auf **Weitere Informationen** und **Trotzdem ausführen** klicken.
 
 Das Programm läuft nur mit einem Lizenzschlüssel, der zu deinem PC passt:
 
@@ -237,6 +261,7 @@ So steckst du es zusammen: Ladegerät in die 12-V-Steckdose, Kabel vom Ladegerä
 - Billige Ladegeräte stören den GNSS-Empfang. Lege Ladegerät und Kabel weit weg von der Antenne.
 - Ein Tablet in der prallen Sonne wird heiß und hört auf zu laden. Eine schattige Halterung oder eine Sonnenblende hilft.
 - Nicht jedes Tablet lädt über einen Adapter, während es ein USB-Gerät versorgt. Teste den Aufbau mit deinem Tablet zu Hause, bevor du aufs Feld fährst.
+- Nicht jedes Micro-USB-Kabel geht. Viele Ladekabel haben keine Datenadern. Der Empfänger leuchtet dann, aber das Tablet findet ihn nicht. Nimm ein Datenkabel und teste es vorher an PC oder Handy: Erscheint dort ein Gerät, hat das Kabel Datenadern. Kurze Kabel (unter 1 m) sind sicherer, weil lange oder dünne Kabel die Spannung einbrechen lassen.
 - Ein Empfänger mit Bluetooth-Modul macht den Adapter überflüssig, weil der USB-C-Anschluss dann zum Laden frei bleibt. Bluetooth-Empfänger verbindest du auf der GNSS-Seite unter **Bluetooth**.
 
 ## Korrekturdaten SAPOS Baden-Württemberg {#sapos}
@@ -296,7 +321,7 @@ Wer auf dem Feld kein Netz hat, kann eine zweite simpleRTK2B als feste Basisstat
 
 - **Es bleibt bei "RTK Float":** Prüfe die freie Sicht zum Himmel und den Mobilfunk und warte einige Minuten. Bei starker Sonnenaktivität (Ionosphäre) dauert das Fixen länger. SAPOS BW meldet das auf seiner Startseite.
 - **"Kein GPS-Fix" oder "GPS ausgefallen":** Spurwerk meldet das nach 3 Sekunden ohne Position. Prüfe Kabel, Antenne und Standortfreigabe.
-- **Der Empfänger wird nicht gefunden:** Prüfe das USB-Kabel und den Adapter. Beende GNSS Master. Tippe auf der GNSS-Seite unter **USB** neu auf **Verbinden**.
+- **Der Empfänger wird nicht gefunden:** Prüfe das USB-Kabel und den Adapter. Leuchtet der Empfänger, wird aber nicht gefunden, hat das Kabel meist keine Datenadern. Probiere ein anderes, kurzes Datenkabel. Beende GNSS Master. Tippe auf der GNSS-Seite unter **USB** neu auf **Verbinden**.
 - **Das Tablet lädt nicht:** Prüfe Ladegerät, Kabel und Adapter nacheinander einzeln. Siehe die Hinweise im Kapitel "Stromversorgung im Traktor".
 - **Der interne Empfänger bleibt ungenau:** Unter Einstellungen zeigt **GNSS-Diagnose**, ob er Rohmessungen und Trägerphase liefert.
 
