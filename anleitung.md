@@ -198,6 +198,8 @@ Bestätigen lassen sich unter anderem: gleichwertige Maßnahmen auf KWasser2-Fl�
 
 **Hinweis ohne Rechtsgewähr:** Die Regeln haben den Stand Dezember 2026 und gelten für 2027 nur vorläufig. Maßgeblich sind die aktuellen Vorschriften und die Auskunft deiner Bewilligungsstelle.
 
+**Fehler gefunden?** Wenn eine Regel falsch ist oder fehlt, schreib mir über den Link "E-Mail an …" im Aufgabenplan. Die E-Mail enthält dann schon Programmstand, Anbau, Arbeitsgang, Datum und die angezeigten Regeln. So kann ich dem nachgehen und mit einem Update oder mit Hilfe antworten. Verweise auf Rechtstexte wie "§ 16 GAPKondV" sind im Aufgabenplan Links zum Nachlesen.
+
 ## Daten sichern {#sichern}
 
 Alles bleibt nur auf dem Gerät. Es gibt keine automatische Online-Sicherung. Sichere deshalb selbst, sonst gehen die Daten bei Defekt, Verlust oder Neuinstallation verloren.
