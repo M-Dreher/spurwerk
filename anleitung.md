@@ -2,6 +2,8 @@
 
 Diese Anleitung zeigt, wie du Spurwerk im Traktor einrichtest und benutzt, zuerst ohne Zusatzgerät und dann mit RTK-Empfänger für zentimetergenaue Spurführung.
 
+Die Bilder zeigen erfundene Beispieldaten, teils vom Tablet, teils von Spurwerk PC. In der App steht an ihrer Stelle ein Link, die Bilder siehst du in der [Online-Anleitung](https://m-dreher.github.io/spurwerk/anleitung.html).
+
 ## Überblick {#ueberblick}
 
 Spurwerk macht aus einem Android-Tablet eine Spurführung für den Traktor. Es gibt zwei Wege:
@@ -45,6 +47,12 @@ Alles in diesem Kapitel funktioniert mit dem GPS des Tablets.
 
 **So ist das Menü aufgebaut:** Die Startseite zeigt oben den Block **Anstehend** mit den nächsten Aufgaben. Darunter stehen die Gruppen **Karte & Flächen**, **Planung**, **Daten**, **Bibliothek** und **Einstellungen**. Ein Tipp auf eine Gruppe öffnet die zweite Stufe mit den einzelnen Seiten. Zurück geht es mit dem Pfeil oben links. In Spurwerk PC stehen dieselben Gruppen in der linken Spalte.
 
+![Startseite auf dem Tablet mit dem Block Anstehend und den Menügruppen](anleitung/tablet_startseite.png)
+
+![Spurwerk PC: Übersicht mit Seitenleiste](anleitung/pc_startseite.png)
+
+![Zweite Menüstufe Karte & Flächen auf dem Tablet](anleitung/tablet_menue_karte.png)
+
 1. **Standort erlauben.** Beim ersten Start fragt Android nach der Standortfreigabe. Wähle "Beim Verwenden der App" oder "Immer".
 2. **Traktor anlegen.** Menü **Einstellungen**, **Traktoren & Geräte**, neuen Traktor anlegen. Trage die Bezeichnung ein, die Spurweite und die Position der GPS-Antenne. Die Antennenposition misst du ab Mitte Hinterachse auf Bodenhöhe, nach vorn oder hinten und seitlich zur Mitte. Unter "Spurführung auf" wählst du, ob die Hinterachse oder ein Rad geführt wird. Ohne RTK ist die Antenne das Tablet selbst, die Angaben sind dann nur grob.
 3. **Gerät anlegen.** Ebenfalls unter **Traktoren & Geräte**: Arbeitsbreite und, falls vorhanden, Fahrgassen für die Sämaschine.
@@ -53,6 +61,16 @@ Alles in diesem Kapitel funktioniert mit dem GPS des Tablets.
    - **Neues Feld:** Feld von Hand anlegen.
    - **Karte:** Auf der Karte ein Flurstück antippen und mit **Als Feld anlegen** übernehmen.
 5. **Karte ansehen.** Menü **Karte & Flächen**, **Karte**. Du siehst Karte, Luftbild oder Satellitenbild und die Flurstücke (Baden-Württemberg, amtliche Daten des LGL). Wie du die Ebenen umschaltest, steht im Kapitel "Kartenebenen". Tippen auf ein Flurstück zeigt Nummer, Gemarkung und amtliche Fläche. Langes Drücken legt ein Hindernis an.
+
+![Traktoren und Geräte auf dem Tablet](anleitung/tablet_traktoren_geraete.png)
+
+![Traktor bearbeiten mit Spurweite und Antennenposition](anleitung/tablet_traktor_bearbeiten.png)
+
+![Feldliste auf dem Tablet](anleitung/tablet_felder.png)
+
+![Feld bearbeiten mit Anbau, Erosion und Feldgrenze](anleitung/tablet_feld_bearbeiten.png)
+
+![Karte mit Feldern, Markierungen und Hindernissen](anleitung/tablet_karte.png)
 
 ## Kartenebenen {#ebenen}
 
@@ -139,6 +157,8 @@ Exportierst du in FIONA statt ETRS89 das alte Gauß-Krüger-System, lehnt Spurwe
 
 Öffne ein Feld mit **Navigation starten** in der Feldliste. Oben siehst du die Lichtleiste. Sie zeigt, wie weit du neben der Spur fährst.
 
+![Spurführung mit Lichtleiste, AB-Linie und bearbeiteter Fläche](anleitung/tablet_spurfuehrung.png)
+
 **AB-Linie setzen**
 
 1. Fahre an den Anfang der ersten Spur und tippe **A setzen**.
@@ -177,12 +197,48 @@ Ein erkannter Befehl erscheint für 3 Sekunden oben links auf der Karte, zum Bei
 - **Grenzpunkte:** Auf der Karte zeigt ein Flurstück die amtlichen Grenzpunkte. **Hinführen** leitet dich mit Pfeil zum Punkt. Eigene Positionen misst du mit **Eigene Position** ein. Spurwerk speichert dabei die Genauigkeit des Empfängers und die Abweichung zum Sollpunkt nach Ost und Nord. Auf Android schreibt der Schalter im Einmess-Dialog die GNSS-Diagnose mit. Die Wahl merkt sich Spurwerk. Beim Speichern oder Verwerfen entsteht ein ZIP mit Bericht und CSV-Dateien zum Senden. Die Werte sind nicht rechtsverbindlich.
 - **Feldgrenze ändern:** Öffne das Feld, tippe **Feldgrenzen bearbeiten** und ziehe die Punkte auf der Karte. Punkte lassen sich neu setzen oder einzeln löschen, die Reihenfolge ändert die Liste mit dem Ziehgriff. Mit **Bearbeiten beenden** sperrst du die Grenze wieder. Ein neues Feld ist sofort im Bearbeitungsmodus.
 
+![Liste der Markierungen auf dem Tablet](anleitung/tablet_markierungen.png)
+
+![Liste der Hindernisse auf dem Tablet](anleitung/tablet_hindernisse.png)
+
+![Aufgezeichnete Arbeitsgänge in Spurwerk PC](anleitung/pc_arbeitsgaenge.png)
+
+## Einmessungen und Flurstücks-Notizen {#listen}
+
+Unter **Karte & Flächen** stehen zwei Listen mit allem, was du zu Flurstücken gespeichert hast:
+
+- **Einmessungen:** jede Einmessung eines Grenzpunkts mit Datum, Flurstück, Feld, Punkt, Ampel, Abstand zum Sollpunkt, Streuung, Zahl der Messwerte, Dauer und Notiz.
+- **Flurstücks-Notizen:** jedes Flurstück mit Notiz, Besitzer oder Pächter, dazu Feld und EMZ.
+
+So arbeitest du mit den Listen:
+
+- **Sortieren:** Tippe auf eine Spaltenüberschrift. Ein zweiter Tipp dreht die Reihenfolge um. Leere Werte stehen immer unten.
+- **Suchen:** Das Suchfeld über der Liste filtert über alle Spalten, zum Beispiel nach einem Pächter oder einer Gemarkung.
+- **Hinspringen:** Tippe auf eine Zeile. Die Karte öffnet sich. Bei einer Einmessung zoomt sie auf die gemessene Stelle, markiert sie mit einem roten Ring, öffnet das Flurstück und wählt den Grenzpunkt aus. Bei einer Notiz zeigt sie das ganze Flurstück mit seinen Angaben.
+
+Das Flurstück lädt Spurwerk dabei aus dem Internet (ALKIS). Ohne Netz bleibt die Karte bei einer Einmessung an der Stelle stehen, das Flurstück fehlt dann.
+
+![Einmessungen als sortierbare Liste in Spurwerk PC](anleitung/pc_einmessungen.png)
+
+![Flurstücks-Notizen als sortierbare Liste in Spurwerk PC](anleitung/pc_flurstuecksnotizen.png)
+
+![Einmessungen auf dem Tablet](anleitung/tablet_einmessungen.png)
+
 ## Anstehende Aufgaben {#anstehend}
 Der Block **Anstehend** auf der Startseite sammelt alles, was bald dran ist: Arbeiten aus dem Aufgabenplan, eigene Aufgaben und Wartung von Traktoren und Geräten. Die ganze Liste öffnest du unter **Planung**, **Anstehende Aufgaben**. Rot ist überfällig, orange bald fällig.
 - **Eigene Aufgabe:** **Aufgabe hinzufügen**, Text eintragen, Datum wählen oder **Ohne Termin** und speichern. Ein Tipp auf die Aufgabe öffnet sie zum Ändern oder Löschen.
+- **Regeltermin:** Im selben Dialog stellst du unter **Wiederholen** ein, wie oft die Aufgabe wiederkommt: **Täglich**, **Wöchentlich**, **Monatlich** oder **Jährlich**, jeweils alle 1, 2, 3 … Einheiten. Wöchentlich wählst du die Wochentage. Monatlich und jährlich wählst du entweder einen Tag im Monat (auch **letzter Tag**) oder einen Wochentag mit Reihenfolge, zum Beispiel **am ersten Samstag**. Jährlich kommt der Monat dazu. Optional setzt du ein Ende. Darunter zeigt der Dialog die nächsten Termine zur Kontrolle. Ein Regeltermin braucht einen ersten Termin.
+- **Beispiel jedes Quartal:** **Monatlich**, alle **3** Monate, **Am ersten Samstag**. Ist der erste Termin der 2. Januar, folgen 3. April, 3. Juli und 2. Oktober.
+- **Regeltermin erledigen:** Beim Abhaken legt Spurwerk den nächsten Termin an und nennt ihn im Hinweis. Hakst du zu spät ab, liegt der nächste Termin trotzdem nach heute. **Rückgängig** löscht den neuen Termin wieder. In der Liste erkennst du Regeltermine am Zeichen ↻ mit der Regel.
 - **Erledigen:** Der Haken am Eintrag markiert ihn als erledigt. Im Hinweis unten kannst du das mit **Rückgängig** zurücknehmen. Bei Aufgaben aus dem Aufgabenplan trägt Spurwerk die Arbeit unter **Arbeitsgänge** ein.
 - **Erledigte ansehen:** Der Knopf blendet die Erledigten der letzten 90 Tage ein und aus. Aufgaben öffnest du dort mit **Wieder öffnen** erneut. Eine erledigte Wartung bleibt erledigt.
 **Wartung:** Unter **Einstellungen**, **Traktoren & Geräte** hat jeder Traktor und jedes Gerät einen Knopf **Wartung**. Mit **Wartung anlegen** trägst du zum Beispiel den Ölwechsel ein, mit einem Intervall in Tagen, in Betriebsstunden oder beidem, dazu wann du es zuletzt gemacht hast. Die Betriebsstunden rechnet Spurwerk aus der Dauer der Arbeitsgänge mit dieser Maschine. Den Stand am Zähler trägst du mit **Stand eintragen** nach. Eine Wartung gilt 14 Tage oder 10 Betriebsstunden vor der Fälligkeit als bald fällig. Mit **Heute erledigt** rechnet Spurwerk die nächste Fälligkeit neu.
+
+![Anstehende Aufgaben auf dem Tablet: überfällig, demnächst und später](anleitung/tablet_anstehend.png)
+
+![Aufgabe mit Regeltermin jedes Quartal am ersten Samstag (Spurwerk PC)](anleitung/pc_aufgabe_regeltermin.png)
+
+![Wartung eines Traktors auf dem Tablet](anleitung/tablet_wartung.png)
 ## Aufgabenplan {#plan}
 
 Im Aufgabenplan planst du Arbeiten für alle Äcker mit gleichem Anbau auf einmal. Spurwerk prüft dabei, ob die Arbeit zum Datum erlaubt ist.
@@ -194,6 +250,12 @@ Im Aufgabenplan planst du Arbeiten für alle Äcker mit gleichem Anbau auf einma
 5. **Maßnahmen bestätigen:** Gibt es eine Ausnahme, stehen unter der Warnung Checkboxen. Ein Beispiel: Pflügen vor Mais im Dezember auf einer KWasser2-Fläche in Baden-Württemberg. Hake "Bewirtschaftung quer zum Hang" an und dazu mindestens eine Maßnahme, etwa "Erosionsschutzstreifen angelegt". Die Karte wird dann grün. Die Aufgabe zeigt ein grünes Zeichen und "mit Maßnahmen zulässig". Die bestätigten Maßnahmen siehst du beim Aufklappen der Aufgabe. Maßnahmen, die nur in bestimmten Zeiten gelten, etwa "zweites Jahr" bei einer Blühfläche ab 1. September, lassen sich außerhalb dieser Zeit nicht anhaken.
 6. **Überschreiben:** Bleibt ein Verstoß, speicherst du mit **Trotzdem speichern**. Die Aufgabe trägt dann ein Warnzeichen.
 7. **Abhaken:** Hake jedes Feld ab, sobald es erledigt ist. Spurwerk trägt die Arbeit dann unter **Arbeitsgänge** ein.
+
+![Anbauplanung eines Jahres auf dem Tablet](anleitung/tablet_anbauplanung.png)
+
+![Aufgabenplanung auf dem Tablet](anleitung/tablet_aufgabenplanung.png)
+
+![Anbauplanung in Spurwerk PC](anleitung/pc_anbauplanung.png)
 
 Geprüft werden unter anderem:
 
@@ -216,6 +278,12 @@ Die Gruppe **Bibliothek** enthält Nachschlagewerke und deine Nachweise:
 - **GLÖZ-Merkblätter:** Wähle das Bundesland, dann erscheinen die Merkblätter des Landes zur Konditionalität. Mit **Neu laden** holst du ein Merkblatt, danach liegt es offline auf dem Gerät. **Im Browser** öffnet die Internetseite, **Lokal löschen** entfernt die gespeicherte Datei.
 - **Dokumentenablage:** Hier legst du Nachweise ab, zum Beispiel den Sachkundenachweis Pflanzenschutz oder den Motorsägenschein. Mit **Hinzufügen** machst du ein Foto oder hängst eine PDF- oder Bilddatei an. Spurwerk berechnet beim Ablegen eine SHA-256-Prüfsumme und vergleicht sie beim Öffnen der Seite und vor jedem Öffnen. Hat sich die Datei verändert, warnt Spurwerk. Unter **Prüfsumme und Details** steht die Prüfsumme zum Kopieren.
 Die Merkblätter und der Pflanzenschutz-Leitfaden stammen von Dritten. Maßgeblich sind immer die aktuellen Fassungen der Herausgeber.
+
+![Hilfsformeln auf dem Tablet](anleitung/tablet_hilfsformeln.png)
+
+![GLÖZ-Merkblätter in Spurwerk PC](anleitung/pc_gloez.png)
+
+![Dokumentenablage in Spurwerk PC](anleitung/pc_dokumente.png)
 ## Daten sichern {#sichern}
 
 Alles bleibt nur auf dem Gerät. Es gibt keine automatische Online-Sicherung. Sichere deshalb selbst, sonst gehen die Daten bei Defekt, Verlust oder Neuinstallation verloren.
@@ -225,6 +293,8 @@ Alles bleibt nur auf dem Gerät. Es gibt keine automatische Online-Sicherung. Si
 3. **Arbeitsgänge als CSV speichern** erzeugt eine Tabelle für Excel oder LibreOffice.
 4. **Sicherung öffnen …** spielt eine Sicherung wieder ein. "Ergänzen" lässt Vorhandenes stehen, "Ersetzen" löscht die gewählten Bereiche zuerst. Vor jedem Einspielen legt Spurwerk selbst eine Sicherung an (die letzten 10 bleiben).
 
+![Export / Import auf dem Tablet](anleitung/tablet_sicherung.png)
+
 **Abgleich mit dem PC**
 
 Das Windows-Programm Spurwerk PC gleicht Daten im eigenen WLAN mit dem Tablet ab, verschlüsselt per QR-Code:
@@ -232,6 +302,12 @@ Das Windows-Programm Spurwerk PC gleicht Daten im eigenen WLAN mit dem Tablet ab
 1. Am PC in Spurwerk links **Abgleich** und **Abgleich starten**.
 2. Am Tablet unter **Daten**, **Export / Import** auf **Mit PC abgleichen …** und den QR-Code scannen.
 3. Mit **Abgleichen** bestätigen.
+
+![Abgleich in Spurwerk PC](anleitung/pc_abgleich.png)
+
+Unter **Einstellungen**, **Datenbank** zeigt Spurwerk PC, wo die Datenbank liegt. Dort verschiebst du sie in einen anderen Ordner, zum Beispiel auf ein Laufwerk, das gesichert wird.
+
+![Ort der Datenbank in Spurwerk PC](anleitung/pc_datenbank.png)
 
 **Spurwerk PC installieren und freischalten**
 
@@ -254,6 +330,8 @@ Dieses Kapitel gilt nur, wenn du einen RTK-Empfänger nutzt.
 3. **Empfänger per USB ans Tablet** anschließen. Die Stromversorgung dazu steht im nächsten Kapitel. Android fragt "Spurwerk für dieses USB-Gerät öffnen?", antworte mit **Immer** und **OK**. Wenn die Zusatz-App GNSS Master auf dem Tablet läuft, beende sie vorher, sie belegt sonst den USB-Port.
 4. **In Spurwerk:** Menü **Einstellungen**, **GNSS**, **USB**, beim Empfänger auf **Verbinden**. Die Baudrate spielt beim F9P über USB keine Rolle. Das Fragezeichen oben auf der GNSS-Seite öffnet diese Anleitung.
 5. **Antennenposition eintragen:** Menü **Einstellungen**, **Traktoren & Geräte**, Traktor öffnen, Abstand der Antenne zur Hinterachse und seitlich zur Mitte messen und eintragen, dazu die Spurweite. Erst damit führt die Spurführung auf Hinterachse oder Rad statt auf die Antenne.
+
+![GNSS-Seite mit Empfänger und RTK-Korrekturen](anleitung/tablet_gnss.png)
 
 Ab Werk gibt der simpleRTK2B die Position einmal pro Sekunde aus. Für eine flüssigere Anzeige kannst du am PC mit dem kostenlosen Programm *u-center* von u-blox die Rate auf 5 Hz stellen. ArduSimple beschreibt das auf seiner Webseite. Nötig ist das nicht.
 
