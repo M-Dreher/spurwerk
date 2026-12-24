@@ -27,7 +27,9 @@
 <li><a href="#fiona-export">Flurstücke aus FIONA exportieren</a></li>
 <li><a href="#spurfuehrung">Spurführung</a></li>
 <li><a href="#fahrten">Fahrten, Markierungen, Hindernisse</a></li>
+<li><a href="#anstehend">Anstehende Aufgaben</a></li>
 <li><a href="#plan">Aufgabenplan</a></li>
+<li><a href="#bibliothek">Bibliothek</a></li>
 <li><a href="#sichern">Daten sichern</a></li>
 <li><a href="#rtk">Mit RTK: Empfänger anschließen</a></li>
 <li><a href="#strom">Stromversorgung im Traktor</a></li>
@@ -71,11 +73,12 @@
 <p>Ohne Tablet kommst du für RTK auf etwa 380 bis 450 €. Ohne RTK brauchst du nur Tablet, Halterung und Ladegerät.</p>
 <h2 id="erste-schritte">Erste Schritte</h2>
 <p>Alles in diesem Kapitel funktioniert mit dem GPS des Tablets.</p>
+<p><strong>So ist das Menü aufgebaut:</strong> Die Startseite zeigt oben den Block <strong>Anstehend</strong> mit den nächsten Aufgaben. Darunter stehen die Gruppen <strong>Karte &amp; Flächen</strong>, <strong>Planung</strong>, <strong>Daten</strong>, <strong>Bibliothek</strong> und <strong>Einstellungen</strong>. Ein Tipp auf eine Gruppe öffnet die zweite Stufe mit den einzelnen Seiten. Zurück geht es mit dem Pfeil oben links. In Spurwerk PC stehen dieselben Gruppen in der linken Spalte.</p>
 <ol>
 <li><strong>Standort erlauben.</strong> Beim ersten Start fragt Android nach der Standortfreigabe. Wähle "Beim Verwenden der App" oder "Immer".</li>
-<li><strong>Traktor anlegen.</strong> Startseite, <strong>Geräte</strong>, neuen Traktor anlegen. Trage die Bezeichnung ein, die Spurweite und die Position der GPS-Antenne. Die Antennenposition misst du ab Mitte Hinterachse auf Bodenhöhe, nach vorn oder hinten und seitlich zur Mitte. Unter "Spurführung auf" wählst du, ob die Hinterachse oder ein Rad geführt wird. Ohne RTK ist die Antenne das Tablet selbst, die Angaben sind dann nur grob.</li>
-<li><strong>Gerät anlegen.</strong> Ebenfalls unter <strong>Geräte</strong>: Arbeitsbreite und, falls vorhanden, Fahrgassen für die Sämaschine.</li>
-<li><strong>Feld anlegen.</strong> Startseite, <strong>Felder</strong>. Es gibt drei Wege:</li>
+<li><strong>Traktor anlegen.</strong> Menü <strong>Einstellungen</strong>, <strong>Traktoren &amp; Geräte</strong>, neuen Traktor anlegen. Trage die Bezeichnung ein, die Spurweite und die Position der GPS-Antenne. Die Antennenposition misst du ab Mitte Hinterachse auf Bodenhöhe, nach vorn oder hinten und seitlich zur Mitte. Unter "Spurführung auf" wählst du, ob die Hinterachse oder ein Rad geführt wird. Ohne RTK ist die Antenne das Tablet selbst, die Angaben sind dann nur grob.</li>
+<li><strong>Gerät anlegen.</strong> Ebenfalls unter <strong>Traktoren &amp; Geräte</strong>: Arbeitsbreite und, falls vorhanden, Fahrgassen für die Sämaschine.</li>
+<li><strong>Feld anlegen.</strong> Menü <strong>Karte &amp; Flächen</strong>, <strong>Felder</strong>. Es gibt drei Wege:</li>
 </ol>
 <ul>
 <li><strong>Import (FIONA, KML):</strong> Datei wählen (KML, KMZ, ZIP oder Shapefile-Teile) und Felder übernehmen. Wie du die Flurstücke aus FIONA exportierst, steht im nächsten Kapitel "Flurstücke aus FIONA exportieren".</li>
@@ -83,7 +86,7 @@
 <li><strong>Karte:</strong> Auf der Karte ein Flurstück antippen und mit <strong>Als Feld anlegen</strong> übernehmen.</li>
 </ul>
 <ol>
-<li><strong>Karte ansehen.</strong> Startseite, <strong>Karte</strong>. Du siehst Karte, Luftbild oder Satellitenbild und die Flurstücke (Baden-Württemberg, amtliche Daten des LGL). Wie du die Ebenen umschaltest, steht im Kapitel "Kartenebenen". Tippen auf ein Flurstück zeigt Nummer, Gemarkung und amtliche Fläche. Langes Drücken legt ein Hindernis an.</li>
+<li><strong>Karte ansehen.</strong> Menü <strong>Karte &amp; Flächen</strong>, <strong>Karte</strong>. Du siehst Karte, Luftbild oder Satellitenbild und die Flurstücke (Baden-Württemberg, amtliche Daten des LGL). Wie du die Ebenen umschaltest, steht im Kapitel "Kartenebenen". Tippen auf ein Flurstück zeigt Nummer, Gemarkung und amtliche Fläche. Langes Drücken legt ein Hindernis an.</li>
 </ol>
 <h2 id="ebenen">Kartenebenen</h2>
 <p>Der Ebenen-Knopf oben rechts auf jeder Karte hat zwei Schalter:</p>
@@ -143,7 +146,7 @@
 <p>Kopiere die ZIP-Datei per USB-Kabel, Cloud-Ordner, E-Mail oder Messenger aufs Tablet. Du musst sie nicht entpacken.</p>
 <p><strong>In Spurwerk übernehmen</strong></p>
 <ol>
-<li>Startseite, <strong>Felder</strong>, <strong>Import (FIONA, KML)</strong>.</li>
+<li>Menü <strong>Karte &amp; Flächen</strong>, <strong>Felder</strong>, <strong>Import (FIONA, KML)</strong>.</li>
 <li><strong>Datei wählen</strong> und die ZIP-Datei auswählen. Hast du sie entpackt, wählst du die Shapefile-Teile <code>.shp</code>, <code>.dbf</code> und <code>.prj</code> (und <code>.cpg</code>, falls vorhanden) gemeinsam aus.</li>
 <li>Die Liste zeigt die gefundenen Schläge mit Fläche in ha. Hake die gewünschten an, <strong>Alle</strong> und <strong>Keine</strong> helfen dabei. Bei <strong>Name aus</strong> wählst du die Spalte für den Feldnamen, <strong>automatisch</strong> nimmt in FIONA-Dateien die Spalte <code>bez</code>.</li>
 <li>Mit <strong>Importieren</strong> übernehmen.</li>
@@ -179,15 +182,23 @@
 <li><strong>Fahrt starten:</strong> Beim Start wählst du Feld, Traktor, Gerät und Arbeitsgang, dazu Sorte oder Mittel und Menge. Jede Fahrt landet in <strong>Arbeitsgänge</strong>. Dort trägst du Arbeitsgänge auch nachträglich ein und bearbeitest sie.</li>
 <li><strong>Markieren:</strong> In der Spurführung hält <strong>Markieren</strong> eine Stelle fest, zum Beispiel Stein, Nässe oder Wildschaden. Alle Markierungen findest du in der Markierungsliste, dort auch mit "Auf Karte".</li>
 <li><strong>Hindernisse:</strong> Feste Hindernisse wie Mast, Schacht oder Baum legst du unter <strong>Hindernisse</strong> an, als Kreis oder Rechteck. Beim Annähern warnt ein Ton. Die Abstände stellst du in den Einstellungen ein. Strommasten lassen sich aus OpenStreetMap übernehmen.</li>
-<li><strong>Hilfsformeln:</strong> Startseite, <strong>Hilfsformeln</strong>, zum Beispiel für Düngermenge und Saatmenge.</li>
-<li><strong>Grenzpunkte:</strong> Auf der Karte zeigt ein Flurstück die amtlichen Grenzpunkte. <strong>Hinführen</strong> leitet dich mit Pfeil zum Punkt. Eigene Positionen misst du mit <strong>Eigene Position</strong> ein. Die Werte sind nicht rechtsverbindlich.</li>
+<li><strong>Hilfsformeln:</strong> Menü <strong>Bibliothek</strong>, <strong>Hilfsformeln</strong>, zum Beispiel für Düngermenge und Saatmenge.</li>
+<li><strong>Grenzpunkte:</strong> Auf der Karte zeigt ein Flurstück die amtlichen Grenzpunkte. <strong>Hinführen</strong> leitet dich mit Pfeil zum Punkt. Eigene Positionen misst du mit <strong>Eigene Position</strong> ein. Spurwerk speichert dabei die Genauigkeit des Empfängers und die Abweichung zum Sollpunkt nach Ost und Nord. Auf Android schreibt der Schalter im Einmess-Dialog die GNSS-Diagnose mit. Die Wahl merkt sich Spurwerk. Beim Speichern oder Verwerfen entsteht ein ZIP mit Bericht und CSV-Dateien zum Senden. Die Werte sind nicht rechtsverbindlich.</li>
+<li><strong>Feldgrenze ändern:</strong> Öffne das Feld, tippe <strong>Feldgrenzen bearbeiten</strong> und ziehe die Punkte auf der Karte. Punkte lassen sich neu setzen oder einzeln löschen, die Reihenfolge ändert die Liste mit dem Ziehgriff. Mit <strong>Bearbeiten beenden</strong> sperrst du die Grenze wieder. Ein neues Feld ist sofort im Bearbeitungsmodus.</li>
+</ul>
+<h2 id="anstehend">Anstehende Aufgaben</h2>
+<p>Der Block <strong>Anstehend</strong> auf der Startseite sammelt alles, was bald dran ist: Arbeiten aus dem Aufgabenplan, eigene Aufgaben und Wartung von Traktoren und Geräten. Die ganze Liste öffnest du unter <strong>Planung</strong>, <strong>Anstehende Aufgaben</strong>. Rot ist überfällig, orange bald fällig.</p>
+<ul>
+<li><strong>Eigene Aufgabe:</strong> <strong>Aufgabe hinzufügen</strong>, Text eintragen, Datum wählen oder <strong>Ohne Termin</strong> und speichern. Ein Tipp auf die Aufgabe öffnet sie zum Ändern oder Löschen.</li>
+<li><strong>Erledigen:</strong> Der Haken am Eintrag markiert ihn als erledigt. Im Hinweis unten kannst du das mit <strong>Rückgängig</strong> zurücknehmen. Bei Aufgaben aus dem Aufgabenplan trägt Spurwerk die Arbeit unter <strong>Arbeitsgänge</strong> ein.</li>
+<li><strong>Erledigte ansehen:</strong> Der Knopf blendet die Erledigten der letzten 90 Tage ein und aus. Aufgaben öffnest du dort mit <strong>Wieder öffnen</strong> erneut. Eine erledigte Wartung bleibt erledigt. <strong>Wartung:</strong> Unter <strong>Einstellungen</strong>, <strong>Traktoren &amp; Geräte</strong> hat jeder Traktor und jedes Gerät einen Knopf <strong>Wartung</strong>. Mit <strong>Wartung anlegen</strong> trägst du zum Beispiel den Ölwechsel ein, mit einem Intervall in Tagen, in Betriebsstunden oder beidem, dazu wann du es zuletzt gemacht hast. Die Betriebsstunden rechnet Spurwerk aus der Dauer der Arbeitsgänge mit dieser Maschine. Den Stand am Zähler trägst du mit <strong>Stand eintragen</strong> nach. Eine Wartung gilt 14 Tage oder 10 Betriebsstunden vor der Fälligkeit als bald fällig. Mit <strong>Heute erledigt</strong> rechnet Spurwerk die nächste Fälligkeit neu.</li>
 </ul>
 <h2 id="plan">Aufgabenplan</h2>
 <p>Im Aufgabenplan planst du Arbeiten für alle Äcker mit gleichem Anbau auf einmal. Spurwerk prüft dabei, ob die Arbeit zum Datum erlaubt ist.</p>
 <ol>
-<li><strong>Anbau eintragen:</strong> Öffne ein Feld und wähle unter <strong>Aufgabenplan</strong> den Anbau, zum Beispiel "Brache mit Blühmischung (ÖR 1b)". Beim Import aus FIONA oder KML übernimmt Spurwerk den Anbau, wenn die Datei eine Spalte wie "Kultur" oder "Nutzung" enthält.</li>
-<li><strong>Erosion und Bundesland:</strong> Trag dort auch die Erosionsklasse nach GLÖZ 5 ein (KWasser1, KWasser2, KWind). Die Klasse steht im Flächenverzeichnis deines Agrarantrags. Das Bundesland erkennt Spurwerk aus der Lage der Feldgrenze. Liegt ein Feld direkt an der Landesgrenze, stellst du es von Hand ein.</li>
-<li><strong>Aufgabe planen:</strong> Startseite, <strong>Aufgabenplan</strong>, <strong>Aufgabe planen</strong>. Wähle den Anbau. Die Auswahl zeigt Anzahl und Namen der Felder, etwa "Mais (3, Nord, Süd, Hang)". Alle Felder mit diesem Anbau sind schon angehakt. In der Zeile <strong>Felder</strong> wählst du einzelne Felder an oder ab, mit <strong>Alle</strong> und <strong>Keine</strong> geht es schneller. Die Zeile zeigt immer die aktuelle Auswahl, bei vielen Feldern endet sie mit "...". Dann wählst du Arbeitsgang und Datum.</li>
+<li><strong>Anbau planen:</strong> Menü <strong>Planung</strong>, <strong>Anbauplanung</strong>. Oben stellst du mit den Pfeilen das Jahr ein. Mit <strong>Anbau planen</strong> wählst du den Anbau, zum Beispiel "Brache mit Blühmischung (ÖR 1b)", und hakst die Felder an, auf denen er in diesem Jahr steht. So legst du für jedes Jahr fest, was wo wächst. Ein Feld hat je Jahr einen Anbau. Wählst du ein Feld, das schon einen anderen Anbau hat, wechselt es dorthin. Nur eine Zwischenfrucht darf neben einem anderen Anbau auf demselben Feld stehen. Beim Import aus FIONA oder KML trägt Spurwerk den erkannten Anbau für das laufende Jahr ein, wenn die Datei eine Spalte wie "Kultur" oder "Nutzung" enthält. Den Anbau wählst du in zwei Stufen: erst den Oberbegriff, zum Beispiel Getreide oder Brache (ÖR 1), dann die Art, zum Beispiel Sommerweizen oder Brache mit Blühmischung. Mit dem Stift an einem Eintrag änderst du den Anbau später. Offene Aufgaben des Jahres ziehen mit. Der Haken am Eintrag markiert den Anbau als abgeschlossen, dann erscheint er nicht mehr im Aufgabenplan.</li>
+<li><strong>Erosion und Bundesland:</strong> Öffne ein Feld und trag unter <strong>Erosion und Lage</strong> die Erosionsklasse nach GLÖZ 5 ein (KWasser1, KWasser2, KWind). Die Klasse steht im Flächenverzeichnis deines Agrarantrags. Das Bundesland erkennt Spurwerk aus der Lage der Feldgrenze. Liegt ein Feld direkt an der Landesgrenze, stellst du es von Hand ein.</li>
+<li><strong>Aufgabe planen:</strong> Menü <strong>Planung</strong>, <strong>Aufgabenplanung</strong>, <strong>Aufgabe planen</strong>. Der Aufgabenplan zeigt das Jahr, das du zuletzt in der Anbauplanung oder oben im Aufgabenplan gewählt hast, und nimmt den Anbau aus dieser Planung. Wähle den Anbau. Die Auswahl zeigt Anzahl und Namen der Felder, etwa "Mais (3, Nord, Süd, Hang)". Alle Felder mit diesem Anbau sind schon angehakt. In der Zeile <strong>Felder</strong> wählst du einzelne Felder an oder ab, mit <strong>Alle</strong> und <strong>Keine</strong> geht es schneller. Die Zeile zeigt immer die aktuelle Auswahl, bei vielen Feldern endet sie mit "...". Dann wählst du Arbeitsgang und Datum.</li>
 <li><strong>Prüfung:</strong> Verstößt die Arbeit gegen eine Regel, erscheint eine orange Warnung mit der Rechtsgrundlage. Ein Beispiel: Mulchen einer Blühfläche im ersten Jahr. Blaue Karten sind Hinweise auf Auflagen, die Spurwerk nicht selbst prüfen kann, etwa Abstände zu Gewässern.</li>
 <li><strong>Maßnahmen bestätigen:</strong> Gibt es eine Ausnahme, stehen unter der Warnung Checkboxen. Ein Beispiel: Pflügen vor Mais im Dezember auf einer KWasser2-Fläche in Baden-Württemberg. Hake "Bewirtschaftung quer zum Hang" an und dazu mindestens eine Maßnahme, etwa "Erosionsschutzstreifen angelegt". Die Karte wird dann grün. Die Aufgabe zeigt ein grünes Zeichen und "mit Maßnahmen zulässig". Die bestätigten Maßnahmen siehst du beim Aufklappen der Aufgabe. Maßnahmen, die nur in bestimmten Zeiten gelten, etwa "zweites Jahr" bei einer Blühfläche ab 1. September, lassen sich außerhalb dieser Zeit nicht anhaken.</li>
 <li><strong>Überschreiben:</strong> Bleibt ein Verstoß, speicherst du mit <strong>Trotzdem speichern</strong>. Die Aufgabe trägt dann ein Warnzeichen.</li>
@@ -196,7 +207,7 @@
 <p>Geprüft werden unter anderem:</p>
 <ul>
 <li><strong>Brache (ÖR 1a):</strong> kein Mähen und Mulchen vom 1. April bis 15. August, keine Bodenbearbeitung bis 31. August, kein Dünger und kein Pflanzenschutz.</li>
-<li><strong>Blühfläche (ÖR 1b):</strong> im ersten Jahr kein Mähen, Mulchen und Umbruch, Einsaat bis 15. Mai.</li>
+<li><strong>Blühfläche (ÖR 1b):</strong> im ersten Jahr kein Mähen, Mulchen und Umbruch, Einsaat bis 15. Mai. Spurwerk unterscheidet ein- und zweijährige Blühmischungen. Nach dem Aussaatjahr gilt die Fläche als zweites Jahr, das erkennt Spurwerk aus der Anbauplanung des Vorjahres.</li>
 <li><strong>Düngeverordnung:</strong> Sperrfristen für Ackerland, Grünland und Feldfutter.</li>
 <li><strong>GLÖZ 1, 4, 5 und 6:</strong> Dauergrünland, Abstand zu Gewässern, Pflugverbote je Erosionsklasse und Mindestbodenbedeckung.</li>
 <li><strong>Baden-Württemberg:</strong> Gewässerrandstreifen und Ausnahmen der Erosionsschutzverordnung. <strong>Bayern:</strong> verschobene Sperrfristen.</li>
@@ -204,10 +215,18 @@
 <p>Bestätigen lassen sich unter anderem: gleichwertige Maßnahmen auf KWasser2-Flächen in Baden-Württemberg (quer zum Hang plus Erosionsschutzstreifen, raue Winterfurche, rasenbildende Vorfrucht, Abdecken oder schwerer Boden), Ausnahmen bei Winderosion, das zweite Jahr einer Blühfläche, die Aussaat von Wintergerste oder Winterraps auf einer Brache ab 15. August, eine vom Land verschobene Sperrfrist und die Genehmigung beim Dauergrünland. Für KWasser1-Flächen und andere Bundesländer sind noch keine Ausnahmen hinterlegt. Dort bleibt die Warnung, die du überschreiben kannst.</p>
 <p><strong>Hinweis ohne Rechtsgewähr:</strong> Die Regeln haben den Stand Dezember 2026 und gelten für 2027 nur vorläufig. Maßgeblich sind die aktuellen Vorschriften und die Auskunft deiner Bewilligungsstelle.</p>
 <p><strong>Fehler gefunden?</strong> Wenn eine Regel falsch ist oder fehlt, schreib mir über den Link "E-Mail an …" im Aufgabenplan. Die E-Mail enthält dann schon Programmstand, Anbau, Arbeitsgang, Datum und die angezeigten Regeln. So kann ich dem nachgehen und mit einem Update oder mit Hilfe antworten. Verweise auf Rechtstexte wie "§ 16 GAPKondV" sind im Aufgabenplan Links zum Nachlesen.</p>
+<h2 id="bibliothek">Bibliothek</h2>
+<p>Die Gruppe <strong>Bibliothek</strong> enthält Nachschlagewerke und deine Nachweise:</p>
+<ul>
+<li><strong>Hilfsformeln:</strong> Rechner, zum Beispiel für Düngermenge und Saatmenge.</li>
+<li><strong>Integrierter Pflanzenschutz:</strong> Das PDF der LEL öffnet sich im PDF-Programm des Geräts.</li>
+<li><strong>GLÖZ-Merkblätter:</strong> Wähle das Bundesland, dann erscheinen die Merkblätter des Landes zur Konditionalität. Mit <strong>Neu laden</strong> holst du ein Merkblatt, danach liegt es offline auf dem Gerät. <strong>Im Browser</strong> öffnet die Internetseite, <strong>Lokal löschen</strong> entfernt die gespeicherte Datei.</li>
+<li><strong>Dokumentenablage:</strong> Hier legst du Nachweise ab, zum Beispiel den Sachkundenachweis Pflanzenschutz oder den Motorsägenschein. Mit <strong>Hinzufügen</strong> machst du ein Foto oder hängst eine PDF- oder Bilddatei an. Spurwerk berechnet beim Ablegen eine SHA-256-Prüfsumme und vergleicht sie beim Öffnen der Seite und vor jedem Öffnen. Hat sich die Datei verändert, warnt Spurwerk. Unter <strong>Prüfsumme und Details</strong> steht die Prüfsumme zum Kopieren. Die Merkblätter und der Pflanzenschutz-Leitfaden stammen von Dritten. Maßgeblich sind immer die aktuellen Fassungen der Herausgeber.</li>
+</ul>
 <h2 id="sichern">Daten sichern</h2>
 <p>Alles bleibt nur auf dem Gerät. Es gibt keine automatische Online-Sicherung. Sichere deshalb selbst, sonst gehen die Daten bei Defekt, Verlust oder Neuinstallation verloren.</p>
 <ol>
-<li>Startseite, <strong>Export / Import</strong>.</li>
+<li>Menü <strong>Daten</strong>, <strong>Export / Import</strong>.</li>
 <li><strong>Sicherung erstellen</strong> speichert alle Daten in einer JSON-Datei. Teile sie per E-Mail oder Messenger oder lege sie auf dem PC ab.</li>
 <li><strong>Arbeitsgänge als CSV speichern</strong> erzeugt eine Tabelle für Excel oder LibreOffice.</li>
 <li><strong>Sicherung öffnen …</strong> spielt eine Sicherung wieder ein. "Ergänzen" lässt Vorhandenes stehen, "Ersetzen" löscht die gewählten Bereiche zuerst. Vor jedem Einspielen legt Spurwerk selbst eine Sicherung an (die letzten 10 bleiben).</li>
@@ -216,11 +235,11 @@
 <p>Das Windows-Programm Spurwerk PC gleicht Daten im eigenen WLAN mit dem Tablet ab, verschlüsselt per QR-Code:</p>
 <ol>
 <li>Am PC in Spurwerk links <strong>Abgleich</strong> und <strong>Abgleich starten</strong>.</li>
-<li>Am Tablet unter <strong>Export / Import</strong> auf <strong>Mit PC abgleichen …</strong> und den QR-Code scannen.</li>
+<li>Am Tablet unter <strong>Daten</strong>, <strong>Export / Import</strong> auf <strong>Mit PC abgleichen …</strong> und den QR-Code scannen.</li>
 <li>Mit <strong>Abgleichen</strong> bestätigen.</li>
 </ol>
 <p><strong>Spurwerk PC installieren und freischalten</strong></p>
-<p>Spurwerk PC kommt als eine Setup-Datei, zum Beispiel Spurwerk-PC-Setup-1.0.0-build3.exe. Die Installation braucht keine Administratorrechte, das Programm landet in deinem Benutzerordner. Windows zeigt bei unbekannten Programmen manchmal "Der Computer wurde durch Windows geschützt". Dann auf <strong>Weitere Informationen</strong> und <strong>Trotzdem ausführen</strong> klicken.</p>
+<p>Spurwerk PC kommt als eine Setup-Datei, zum Beispiel Spurwerk-PC-Setup-1.0.0-build4.exe. Die Installation braucht keine Administratorrechte, das Programm landet in deinem Benutzerordner. Windows zeigt bei unbekannten Programmen manchmal "Der Computer wurde durch Windows geschützt". Dann auf <strong>Weitere Informationen</strong> und <strong>Trotzdem ausführen</strong> klicken.</p>
 <p>Das Programm läuft nur mit einem Lizenzschlüssel, der zu deinem PC passt:</p>
 <ol>
 <li>Spurwerk PC starten. Es zeigt einen <strong>Rechnercode</strong>, zum Beispiel K7QM-2XVD-9HTR-4PNC.</li>
@@ -234,8 +253,8 @@
 <li><strong>Antenne aufs Kabinendach</strong>, möglichst mittig und mit freier Sicht zum Himmel. Die Antenne des Kits hat einen Magnetfuß. Eine Metallfläche darunter (Dach oder Blech, mindestens 10 cm) verbessert den Empfang.</li>
 <li><strong>Antennenkabel</strong> zum Empfänger in der Kabine führen, durch Tür- oder Fensterdichtung und ohne Knick.</li>
 <li><strong>Empfänger per USB ans Tablet</strong> anschließen. Die Stromversorgung dazu steht im nächsten Kapitel. Android fragt "Spurwerk für dieses USB-Gerät öffnen?", antworte mit <strong>Immer</strong> und <strong>OK</strong>. Wenn die Zusatz-App GNSS Master auf dem Tablet läuft, beende sie vorher, sie belegt sonst den USB-Port.</li>
-<li><strong>In Spurwerk:</strong> Startseite, <strong>GNSS</strong>, <strong>USB</strong>, beim Empfänger auf <strong>Verbinden</strong>. Die Baudrate spielt beim F9P über USB keine Rolle. Das Fragezeichen oben auf der GNSS-Seite öffnet diese Anleitung.</li>
-<li><strong>Antennenposition eintragen:</strong> Startseite, <strong>Geräte</strong>, Traktor öffnen, Abstand der Antenne zur Hinterachse und seitlich zur Mitte messen und eintragen, dazu die Spurweite. Erst damit führt die Spurführung auf Hinterachse oder Rad statt auf die Antenne.</li>
+<li><strong>In Spurwerk:</strong> Menü <strong>Einstellungen</strong>, <strong>GNSS</strong>, <strong>USB</strong>, beim Empfänger auf <strong>Verbinden</strong>. Die Baudrate spielt beim F9P über USB keine Rolle. Das Fragezeichen oben auf der GNSS-Seite öffnet diese Anleitung.</li>
+<li><strong>Antennenposition eintragen:</strong> Menü <strong>Einstellungen</strong>, <strong>Traktoren &amp; Geräte</strong>, Traktor öffnen, Abstand der Antenne zur Hinterachse und seitlich zur Mitte messen und eintragen, dazu die Spurweite. Erst damit führt die Spurführung auf Hinterachse oder Rad statt auf die Antenne.</li>
 </ol>
 <p>Ab Werk gibt der simpleRTK2B die Position einmal pro Sekunde aus. Für eine flüssigere Anzeige kannst du am PC mit dem kostenlosen Programm *u-center* von u-blox die Rate auf 5 Hz stellen. ArduSimple beschreibt das auf seiner Webseite. Nötig ist das nicht.</p>
 <h2 id="strom">Stromversorgung im Traktor</h2>
@@ -268,7 +287,7 @@
 <li>Nach der Freischaltung kommen die <strong>HEPS-Kennung</strong> (Benutzername) und das <strong>Passwort</strong> per Post oder E-Mail.</li>
 </ol>
 <p><strong>In Spurwerk eintragen</strong></p>
-<p>Startseite, <strong>GNSS</strong>, Bereich <strong>RTK-Korrekturen (NTRIP)</strong>:</p>
+<p>Menü <strong>Einstellungen</strong>, <strong>GNSS</strong>, Bereich <strong>RTK-Korrekturen (NTRIP)</strong>:</p>
 <ul>
 <li><strong>Server:</strong> <code>www.sapos-bw-ntrip.de</code></li>
 <li><strong>Port:</strong> <code>2101</code></li>
